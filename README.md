@@ -10,7 +10,7 @@ Connect once to the Qonvert MCP server at `https://mcp.qonvert.ai/mcp` using Str
 
 | What the user wants | Useful first result |
 | --- | --- |
-| **Google Ads MCP / Yandex Direct MCP** | Ask for campaign clicks by day from the authorized advertising account. For a guest demo, try the UTM check below. |
+| **Google Ads MCP / Yandex Direct MCP** | Review campaign performance from the authorized advertising account. To try the Google Ads audit first, use the [sample search-terms CSV](guides/examples/google-ads-search-terms-demo.csv). |
 | **Google Analytics MCP / GA4 MCP** | Compare sessions and key events over two complete periods. Start with the [free example or a GA4 export](guides/google-analytics-mcp.md). |
 | **Google Search Console MCP** | Find a page with search impressions and low CTR. Start with the [free example or an export](guides/google-search-console-mcp.md). |
 | **MongoDB orders via MCP** | Ask how many orders were created in a selected period. Use a configured orders collection with a supported schema and explicit read consent. |
@@ -32,12 +32,13 @@ Five standalone skills work without a Qonvert account. The sixth helps an assist
 | [Review existing ad performance](skills/review-ad-performance/SKILL.md) | A short list of evidence-backed priorities for Google Ads or Yandex Direct. |
 | [Connect Qonvert](skills/connect-qonvert/SKILL.md) | Reuse your saved GA4, ads and supported orders sources in an authorized assistant, or continue to an advertising scenario. Requires a Qonvert account for the live connection. |
 
-## Free Google Ads MCP
+## Google Ads MCP and campaign optimization
 
-Review the spend, recorded bookings and search terms from a synthetic Google Ads campaign. Prepare one change for approval, then try the workflow with your own account during the three-day product trial. The guide also includes a public UTM check.
+Review spend, recorded conversions, and search terms in an existing Google Ads campaign. Use the synthetic hotel export to prepare one change for approval. To review your own account, start the trial in Qonvert. Connected actions in an assistant depend on the client, plan, and account permission.
 
-- [Google Ads MCP for Claude: Review an Existing Campaign](guides/google-ads-mcp-for-claude.md)
-- [Google Ads audit checklist](guides/google-ads-audit-checklist.md)
+- [Google Ads MCP for Claude](https://qonvert.ai/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=guide&utm_campaign=google_ads_mcp&utm_content=skills_readme_claude_audit) — run the sample analysis and prepare an exact-match negative keyword for review. The [Markdown guide](guides/google-ads-mcp-for-claude.md) and [sample CSV](guides/examples/google-ads-search-terms-demo.csv) are also available in this repo.
+- [Google Ads Audit Checklist](https://qonvert.ai/blog/google-ads-audit-checklist?utm_source=github&utm_medium=guide&utm_campaign=google_ads_mcp&utm_content=skills_readme_ads_checklist) — seven checks to make before changing bids or budget, with a [short Markdown version](guides/google-ads-audit-checklist.md).
+- [Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=github&utm_medium=guide&utm_campaign=google_ads_mcp&utm_content=skills_readme_trial) — connect your Google Ads account in Qonvert, no card required.
 
 ## Яндекс Директ MCP
 
