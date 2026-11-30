@@ -6,17 +6,22 @@ Use **Qonvert Marketing AI** to review one Google Ads campaign you already run. 
 
 ## Try the review with a sample report
 
-The table is synthetic. It represents 30 complete reporting days for a fictional hotel, after its booking action had time to report.
+Download the [sample search terms CSV](examples/google-ads-search-terms-demo.csv). It contains synthetic data for a fictional hotel that runs a Search campaign. The USD report covers October 1–30, 2026. For this exercise, assume the booking action had time to report.
 
 | Campaign | Ad group | Search term | Clicks | Spend | Recorded bookings |
 | --- | --- | --- | ---: | ---: | ---: |
 | Direct Bookings | City Rooms | hotel front desk jobs | 28 | $84 | 0 |
+| Direct Bookings | City Rooms | hotel rooms near central station | 36 | $108 | 6 |
+| Direct Bookings | City Rooms | book hotel room downtown | 24 | $72 | 3 |
+| Direct Bookings | City Rooms | downtown hotel weekend deals | 16 | $48 | 2 |
 
-Give Claude the table or a sanitized export and ask:
+Attach the CSV in Claude and ask:
 
-> Review these Google Ads search terms using recorded bookings as the outcome. Show one proposed change with the exact campaign, ad group, search term, and evidence. Tell me what to verify before I approve it.
+> Review the attached Google Ads search terms for October 1–30 using recorded bookings as the outcome. Reconcile the shown clicks, spend, and bookings. Propose one change with its campaign, ad group, exact search term, and evidence. Explain what I should verify before approving it. Leave the change pending.
 
-A candidate is to add the exact-match negative keyword `[hotel front desk jobs]` to **Direct Bookings → City Rooms**. The query suggests job-seeking intent and accounts for $84 in spend with zero recorded bookings in the sample. Check existing exclusions, conversion lag, and related booking terms before approving. The [open ad review skill](../skills/review-ad-performance/SKILL.md) describes how to handle missing evidence.
+The four rows total **104 clicks, $312 in spend, and 11 recorded bookings**. One candidate is the exact-match negative keyword `[hotel front desk jobs]` in **Direct Bookings → City Rooms**. Its $84 in spend produced zero recorded bookings in this sample, and the words suggest job-seeking intent. Keep the three booking queries eligible. Check existing exclusions, conversion lag, and the exact affected ad group before approving. The [open ad review skill](../skills/review-ad-performance/SKILL.md) describes how to handle missing evidence.
+
+The exercise uses just the sample file. The spend is historical within the demo, and future savings are unmeasured.
 
 If you approve a supported change in Qonvert, confirm it in the intended ad group after application. Compare job-seeker spend and recorded bookings across comparable reporting periods with the same conversion definition. [Google Ads search terms](https://support.google.com/google-ads/answer/2472708?hl=en) · [Conversion lag](https://support.google.com/google-ads/answer/9347065?hl=en) · [Negative keywords](https://support.google.com/google-ads/answer/2453972?hl=en)
 
