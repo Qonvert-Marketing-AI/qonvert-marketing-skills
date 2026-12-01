@@ -3,7 +3,7 @@ name: google-analytics-mcp
 description: Use Qonvert MCP to read and compare Google Analytics 4 sessions, key events and tracked purchase revenue for an authorized GA4 property.
 ---
 
-# Google Analytics MCP (GA4 MCP)
+# Free Google Analytics MCP (GA4 MCP)
 
 [Register on Qonvert.ai](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=google-analytics-mcp) to see how traffic and key events changed in your GA4 property directly in your assistant.
 
