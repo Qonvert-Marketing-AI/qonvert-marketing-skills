@@ -1,0 +1,326 @@
+[
+  {
+    "id": "product_hunt",
+    "title": "Product Hunt",
+    "category": "launch",
+    "url": "https://help.producthunt.com/en/articles/479557-how-to-post-a-product",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Launch a working product for early-adopter feedback. Posting requires an eligible personal account.",
+      "ru": "Запустите работающий продукт и соберите отзывы первых пользователей. Нужен личный аккаунт с правом публикации.",
+      "es": "Lanza un producto funcional y recibe comentarios de los primeros usuarios. Se requiere una cuenta personal habilitada."
+    }
+  },
+  {
+    "id": "google_business_profile",
+    "title": "Google Business Profile",
+    "category": "local",
+    "url": "https://support.google.com/business/answer/2911778?hl=en",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Add or claim a profile on Google Search and Maps for an eligible storefront or service-area business.",
+      "ru": "Добавьте или подтвердите профиль в Google Поиске и Картах для точки с приёмом клиентов или выездного бизнеса.",
+      "es": "Añade o reclama un perfil en Google y Maps para un local o negocio que atiende en un área de servicio."
+    }
+  },
+  {
+    "id": "yandex_business",
+    "title": "Yandex Business · Яндекс Бизнес",
+    "category": "local",
+    "url": "https://yandex.ru/support/business-priority/ru/add-company/add-org",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Add your organisation to Yandex Maps and Search. Have the address, hours and a verification contact ready.",
+      "ru": "Добавьте организацию в Яндекс Карты и Поиск. Подготовьте адрес, часы работы и контакт для проверки.",
+      "es": "Añade tu negocio a Yandex Maps y Búsqueda. Prepara la dirección, los horarios y un contacto de verificación."
+    }
+  },
+  {
+    "id": "two_gis",
+    "title": "2GIS · 2ГИС",
+    "category": "local",
+    "url": "https://help.2gis.ru/question/kak-dobavit-kompaniyu-v-2gis",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Submit a physical business to the directory in a covered city. 2GIS checks the details before publishing.",
+      "ru": "Добавьте физическую точку в справочник в городе, где работает 2ГИС. Данные проверят перед публикацией.",
+      "es": "Añade un negocio físico en una ciudad cubierta. 2GIS verifica los datos antes de publicar."
+    }
+  },
+  {
+    "id": "mcp_registry",
+    "title": "Official MCP Registry",
+    "category": "developer",
+    "url": "https://github.com/modelcontextprotocol/registry/blob/main/docs/modelcontextprotocol-io/quickstart.mdx",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "List a public MCP server so clients can discover it. Prepare its metadata and verify your publishing namespace.",
+      "ru": "Добавьте публичный MCP-сервер в официальный реестр. Подготовьте метаданные и подтвердите пространство имён.",
+      "es": "Publica un servidor MCP público para que los clientes lo descubran. Prepara sus metadatos y verifica el espacio de nombres."
+    }
+  },
+  {
+    "id": "alternativeto",
+    "title": "AlternativeTo",
+    "category": "software",
+    "url": "https://alternativeto.net/faq/#add-a-new-application",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Suggest an application and relevant alternatives. Standard review is free; priority review is optional.",
+      "ru": "Предложите приложение и его аналоги. Обычная модерация бесплатна, ускоренная оплачивается отдельно.",
+      "es": "Propón una aplicación y alternativas relevantes. La revisión normal es gratuita y la prioritaria es opcional."
+    }
+  },
+  {
+    "id": "g2",
+    "title": "G2",
+    "category": "software",
+    "url": "https://documentation.g2.com/help/docs/finding-or-listing-a-product-on-g2",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Request or claim a basic B2B software listing and prepare a product description for review.",
+      "ru": "Запросите или подтвердите базовый профиль B2B-продукта и подготовьте описание для модерации.",
+      "es": "Solicita o reclama la ficha básica de un producto B2B y prepara su descripción para revisión."
+    }
+  },
+  {
+    "id": "linkedin_pages",
+    "title": "LinkedIn Pages",
+    "category": "profiles",
+    "url": "https://business.linkedin.com/advertise/linkedin-pages",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Create a free company page with your website, branding and updates for a professional audience.",
+      "ru": "Создайте бесплатную страницу компании с сайтом, логотипом и новостями для профессиональной аудитории.",
+      "es": "Crea una página de empresa gratuita con tu sitio web, marca y novedades para una audiencia profesional."
+    }
+  },
+  {
+    "id": "saashub",
+    "title": "SaaSHub",
+    "category": "software",
+    "url": "https://www.saashub.com/faq",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Submit a working software product to a directory of alternatives. Check its submission and verification rules.",
+      "ru": "Добавьте работающий софт в каталог альтернатив. Проверьте правила подачи заявки и подтверждения продукта.",
+      "es": "Envía un producto de software funcional a un directorio de alternativas. Consulta las reglas de envío y verificación."
+    }
+  },
+  {
+    "id": "apple_business",
+    "title": "Apple Business",
+    "category": "local",
+    "url": "https://www.apple.com/newsroom/2026/03/introducing-apple-business-a-new-all-in-one-platform-for-businesses-of-all-sizes/",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Manage an eligible location’s Apple Maps place card with business hours, photos and where to find you.",
+      "ru": "Управляйте карточкой точки в Apple Maps. Добавьте адрес, часы работы и фотографии.",
+      "es": "Gestiona la ficha de una ubicación apta en Apple Maps con dirección, horarios y fotos."
+    }
+  },
+  {
+    "id": "bing_places",
+    "title": "Bing Places",
+    "category": "local",
+    "url": "https://www.bing.com/forbusiness/help/modernExperience?setlang=en",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Add or claim a listing in Bing Search and Maps where supported, then verify the business.",
+      "ru": "Добавьте или подтвердите карточку в поиске и картах Bing в поддерживаемом регионе. Пройдите проверку организации.",
+      "es": "Añade o reclama una ficha en Bing y Maps en un mercado admitido y verifica el negocio."
+    }
+  },
+  {
+    "id": "tripadvisor",
+    "title": "Tripadvisor",
+    "category": "local",
+    "url": "https://www.tripadvisor.com/Owners",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Add or claim the basic listing for an eligible restaurant, accommodation or attraction. Check the listing category.",
+      "ru": "Добавьте или подтвердите базовую карточку ресторана, объекта размещения или достопримечательности. Проверьте категорию точки.",
+      "es": "Añade o reclama la ficha básica de un restaurante, alojamiento o atracción. Comprueba la categoría admitida."
+    }
+  },
+  {
+    "id": "crozdesk",
+    "title": "Crozdesk",
+    "category": "software",
+    "url": "https://crozdesk.com/about-us",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Apply for a free vendor listing in a business software directory and complete the product profile after review.",
+      "ru": "Подайте заявку на бесплатное размещение B2B-программы. После проверки заполните профиль продукта.",
+      "es": "Solicita una ficha gratuita de software empresarial y completa el perfil del producto tras la revisión."
+    }
+  },
+  {
+    "id": "trustpilot",
+    "title": "Trustpilot",
+    "category": "reviews",
+    "url": "https://business.trustpilot.com/pricing",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Claim your company profile on the free plan and respond to reviews. Paid features have separate terms.",
+      "ru": "Подтвердите профиль компании на бесплатном плане и отвечайте на отзывы. У платных функций отдельные условия.",
+      "es": "Reclama el perfil de tu empresa en el plan gratuito y responde a reseñas. Las funciones de pago tienen otras condiciones."
+    }
+  },
+  {
+    "id": "yelp",
+    "title": "Yelp",
+    "category": "local",
+    "url": "https://biz.yelp.com/",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Claim a free business page in a supported market to update your address, hours and photos.",
+      "ru": "Подтвердите бесплатную страницу компании в поддерживаемом регионе. Обновите адрес, график и фотографии.",
+      "es": "Reclama una página gratuita en un mercado admitido para actualizar la dirección, los horarios y las fotos."
+    }
+  },
+  {
+    "id": "uneed",
+    "title": "Uneed",
+    "category": "launch",
+    "url": "https://help.uneed.best/getting-started/how-to-submit-your-first-product",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Apply for a free launch slot if your product qualifies. The queue is limited and retention depends on the launch result.",
+      "ru": "Подайте заявку в бесплатную очередь, если продукт подходит. Места ограничены, сохранение страницы зависит от результата запуска.",
+      "es": "Solicita un turno gratuito si el producto cumple los requisitos. La cola es limitada y la ficha depende del resultado del lanzamiento."
+    }
+  },
+  {
+    "id": "openstreetmap",
+    "title": "OpenStreetMap",
+    "category": "local",
+    "url": "https://wiki.openstreetmap.org/wiki/Shops",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Add verifiable facts about a real shop or venue to the map. This is a map edit, with no promotional text.",
+      "ru": "Нанесите на карту реально существующую точку и добавьте проверяемые сведения. Рекламный текст не подходит.",
+      "es": "Añade a un mapa los datos verificables de un local real. La edición cartográfica excluye textos promocionales."
+    }
+  },
+  {
+    "id": "github_topics",
+    "title": "GitHub Topics",
+    "category": "developer",
+    "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Add relevant topics to a public repository so developers can discover the project by subject.",
+      "ru": "Добавьте подходящие темы в публичный репозиторий, чтобы разработчики находили проект через поиск по темам.",
+      "es": "Añade temas relevantes a un repositorio público para que otros desarrolladores encuentren el proyecto."
+    }
+  },
+  {
+    "id": "dev_community",
+    "title": "DEV Community",
+    "category": "community",
+    "url": "https://dev.to/help/getting-started",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Publish a practical developer article that stands on its own. Use a project link when it helps the reader.",
+      "ru": "Опубликуйте техническую статью с самостоятельной пользой. Ссылку на проект добавляйте, если она помогает читателю.",
+      "es": "Publica un artículo práctico y completo para desarrolladores. Incluye un enlace al proyecto si aporta valor al lector."
+    }
+  },
+  {
+    "id": "npm",
+    "title": "npm",
+    "category": "developer",
+    "url": "https://docs.npmjs.com/creating-and-publishing-unscoped-public-packages/",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Publish a public JavaScript package with installation and usage examples in its README.",
+      "ru": "Опубликуйте публичный JavaScript-пакет с инструкцией установки и примерами в README.",
+      "es": "Publica un paquete JavaScript público con instalación y ejemplos de uso en el README."
+    }
+  },
+  {
+    "id": "pypi",
+    "title": "PyPI",
+    "category": "developer",
+    "url": "https://docs.pypi.org/publishing/publishing-to-pypi/",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Publish an installable Python package with accurate metadata and a useful description.",
+      "ru": "Опубликуйте устанавливаемый Python-пакет с точными метаданными и понятным описанием.",
+      "es": "Publica un paquete de Python instalable con metadatos y una descripción clara."
+    }
+  },
+  {
+    "id": "docker_hub",
+    "title": "Docker Hub",
+    "category": "developer",
+    "url": "https://docs.docker.com/docker-hub/",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Publish a public container image with tags and instructions for running it. Free usage limits apply.",
+      "ru": "Разместите публичный образ контейнера с тегами и инструкцией запуска. У бесплатного плана есть лимиты.",
+      "es": "Publica una imagen pública de contenedor con etiquetas e instrucciones. Se aplican límites de uso gratuitos."
+    }
+  },
+  {
+    "id": "hugging_face_static",
+    "title": "Hugging Face Static Spaces",
+    "category": "developer",
+    "url": "https://huggingface.co/docs/hub/spaces-overview",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Publish an interactive static demo for an ML project or dataset. Compute-based Spaces have separate terms.",
+      "ru": "Разместите статичное веб-демо для ML-проекта или набора данных. Для Spaces с вычислениями действуют отдельные условия.",
+      "es": "Publica una demo web estática de un proyecto de ML o un conjunto de datos. El cómputo tiene otras condiciones."
+    }
+  },
+  {
+    "id": "wordpress_plugins",
+    "title": "WordPress.org Plugin Directory",
+    "category": "developer",
+    "url": "https://developer.wordpress.org/plugins/wordpress-org/",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Submit a functional, GPL-compatible WordPress plugin with installation details. The directory reviews new plugins.",
+      "ru": "Подайте на модерацию работающий GPL-совместимый плагин WordPress с инструкцией установки.",
+      "es": "Envía a revisión un plugin funcional de WordPress compatible con GPL que incluya instrucciones de instalación."
+    }
+  },
+  {
+    "id": "firefox_addons",
+    "title": "Firefox Add-ons",
+    "category": "developer",
+    "url": "https://extensionworkshop.com/documentation/publish/submitting-an-add-on/",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Submit a Firefox extension with its listing, license and privacy details where applicable. Review is required.",
+      "ru": "Подайте расширение Firefox на проверку. Добавьте описание, лицензию и сведения о приватности, если они нужны.",
+      "es": "Envía una extensión de Firefox a revisión con su ficha, licencia y datos de privacidad si corresponden."
+    }
+  },
+  {
+    "id": "flathub",
+    "title": "Flathub",
+    "category": "developer",
+    "url": "https://docs.flathub.org/docs/for-app-authors/submission",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Submit a usable Linux application as a Flatpak with a build manifest and redistributable content.",
+      "ru": "Подайте работающее Linux-приложение в формате Flatpak с манифестом сборки и правами на распространение.",
+      "es": "Envía una aplicación Linux funcional como Flatpak, con manifiesto de compilación y derechos de distribución."
+    }
+  },
+  {
+    "id": "open_vsx",
+    "title": "Open VSX Registry",
+    "category": "developer",
+    "url": "https://github.com/eclipse-openvsx/openvsx/wiki/Publishing-Extensions",
+    "verified_at": "2026-12-01",
+    "description": {
+      "en": "Publish a compatible editor extension after setting up your namespace and accepting the publisher agreement.",
+      "ru": "Опубликуйте совместимое расширение редактора после настройки пространства имён и принятия соглашения издателя.",
+      "es": "Publica una extensión de editor compatible tras preparar el espacio de nombres y aceptar el acuerdo de publicación."
+    }
+  }
+]
