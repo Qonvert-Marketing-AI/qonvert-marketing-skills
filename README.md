@@ -22,4 +22,8 @@ Install a free Agent Skill to guide your assistant through an advertising, analy
 
 All five skills share the same MCP connection. Qonvert runs the marketing workflows and checks project permissions and plan access. Advertising changes require confirmation of the exact proposal. [Connect catalog](https://qonvert.ai/connect)
 
+## Free placement directory
+
+[Browse verified placement sites or add one through a pull request](directories/free-placements/README.md).
+
 [MIT License](LICENSE)
