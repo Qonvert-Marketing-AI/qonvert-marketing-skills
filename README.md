@@ -1,6 +1,8 @@
 # Qonvert Marketing Skills
 
-Five free Agent Skills for working with advertising, analytics and search data through Qonvert MCP. A Qonvert account is required to use any of these skills. [Register or sign in to Qonvert](https://qonvert.ai/sign-in)
+Install a free Agent Skill to guide your assistant through an advertising, analytics or search task. Connect the shared Qonvert MCP server to give the assistant access to your authorized project data. Project access requires a Qonvert account. Eligible accounts can start a trial. Choose a paid plan for ongoing access to its features and limits.
+
+[Register for a Qonvert trial](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog) · [Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dagent_skills_catalog%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dcatalog%23billing-plans&utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=catalog)
 
 ## Connect Qonvert
 
@@ -12,11 +14,11 @@ Five free Agent Skills for working with advertising, analytics and search data t
 
 | Skill | What to use it for |
 | --- | --- |
-| [Free Google Ads MCP](skills/google-ads-mcp/SKILL.md) | Connect Google Ads, review campaign performance, optimize existing ads and prepare supported campaign drafts. |
-| [Free Yandex Direct MCP (Яндекс реклама MCP)](skills/yandex-direct-mcp/SKILL.md) | Connect Yandex Direct, review campaign performance, optimize existing ads and prepare supported campaign drafts. |
-| [Free Google Analytics MCP (GA4 MCP)](skills/google-analytics-mcp/SKILL.md) | Compare sessions, key events and tracked purchase revenue from your GA4 property. |
-| [Free Google Search Console MCP](skills/google-search-console-mcp/SKILL.md) | Review organic search clicks, impressions, CTR and average position by page or query. |
-| [Free Yandex Metrica MCP (Яндекс Метрика MCP)](skills/yandex-metrika-mcp/SKILL.md) | Compare visits and configured goals from your Metrica counter. |
+| [Free Google Ads Agent Skill](skills/google-ads-mcp/SKILL.md) | Connect Google Ads, review campaign performance, optimize existing ads and prepare supported campaign drafts. |
+| [Free Yandex Direct Agent Skill (Яндекс Директ)](skills/yandex-direct-mcp/SKILL.md) | Connect Yandex Direct, review campaign performance, optimize existing ads and prepare supported campaign drafts. |
+| [Free Google Analytics 4 Agent Skill (GA4)](skills/google-analytics-mcp/SKILL.md) | Compare sessions, key events and tracked purchase revenue from your GA4 property. |
+| [Free Google Search Console Agent Skill](skills/google-search-console-mcp/SKILL.md) | Review organic search clicks, impressions, CTR and average position by page or query. |
+| [Free Yandex Metrica Agent Skill (Яндекс Метрика)](skills/yandex-metrika-mcp/SKILL.md) | Compare visits and configured goals from your Metrica counter. |
 
 All five skills share the same MCP connection. Qonvert runs the marketing workflows and checks project permissions and plan access. Advertising changes require confirmation of the exact proposal. [Connect catalog](https://qonvert.ai/connect)
 
