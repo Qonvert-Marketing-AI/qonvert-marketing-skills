@@ -1,8 +1,8 @@
 {
   "name": "qonvert-marketing",
   "displayName": "Qonvert Marketing AI",
-  "version": "0.1.6",
-  "description": "Google Ads optimization MCP for existing campaigns. Review proposed changes in Qonvert. Start a 3-day free trial without a card.",
+  "version": "0.1.7",
+  "description": "Five skills for Google Ads, Yandex Direct, GA4, Google Search Console, and Yandex Metrica. A connected Qonvert account is required.",
   "author": {
     "name": "Qonvert Marketing AI"
   },
@@ -11,12 +11,14 @@
   "icon": "./assets/logo.png",
   "privacyPolicyUrl": "https://qonvert.ai/policy",
   "termsOfServiceUrl": "https://qonvert.ai/terms",
-  "documentationUrl": "https://qonvert.ai/connect/google-ads-optimization",
+  "documentationUrl": "https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills#skills",
   "repository": "https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills",
   "keywords": [
     "google-ads",
-    "optimization",
-    "ppc",
+    "yandex-direct",
+    "ga4",
+    "search-console",
+    "yandex-metrika",
     "mcp",
     "marketing"
   ]
