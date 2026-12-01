@@ -3,7 +3,7 @@ name: yandex-metrika-mcp
 description: Use Qonvert MCP to compare Yandex Metrica visits and configured goal results from an authorized counter.
 ---
 
-# Yandex Metrica MCP
+# Free Yandex Metrica MCP (Яндекс Метрика MCP)
 
 [Register on Qonvert.ai](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=yandex-metrika-mcp) to compare visits and goal activity from your Yandex Metrica counter directly in your assistant.
 

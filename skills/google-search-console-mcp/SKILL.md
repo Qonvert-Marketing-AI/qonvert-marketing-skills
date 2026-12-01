@@ -3,7 +3,7 @@ name: google-search-console-mcp
 description: Use Qonvert MCP to report Google Search Console clicks, impressions, CTR and average position for an authorized website property.
 ---
 
-# Google Search Console MCP
+# Free Google Search Console MCP
 
 [Register on Qonvert.ai](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=google-search-console-mcp) to see which pages and queries bring your site clicks from Google Search.
 

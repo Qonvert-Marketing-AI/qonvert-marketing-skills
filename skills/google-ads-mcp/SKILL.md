@@ -3,7 +3,7 @@ name: google-ads-mcp
 description: Use Qonvert MCP to connect Google Ads, review campaign performance, optimize existing campaigns, or prepare a supported Google Ads draft.
 ---
 
-# Google Ads MCP
+# Free Google Ads MCP
 
 [Register on Qonvert.ai](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=google-ads-mcp) to review Google Ads performance and get suggested improvements for the campaigns you already run.
 

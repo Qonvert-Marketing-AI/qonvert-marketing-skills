@@ -3,7 +3,7 @@ name: yandex-direct-mcp
 description: Use Qonvert MCP to connect Yandex Direct, review campaign performance, optimize existing campaigns, or prepare a supported Yandex Direct draft.
 ---
 
-# Yandex Direct MCP
+# Free Yandex Direct MCP (Яндекс реклама MCP)
 
 [Register on Qonvert.ai](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=yandex-direct-mcp) to review Yandex Direct performance and get suggested improvements for the campaigns you already run.
 
