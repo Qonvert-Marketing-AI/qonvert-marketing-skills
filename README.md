@@ -10,7 +10,7 @@ Connect once to the Qonvert MCP server at `https://mcp.qonvert.ai/mcp` using Str
 
 | What the user wants | Useful first result |
 | --- | --- |
-| **Google Ads MCP / Yandex Direct MCP** | Review campaign performance from the authorized advertising account. To try the Google Ads audit first, use the [sample search-terms CSV](guides/examples/google-ads-search-terms-demo.csv). |
+| **Google Ads MCP / Yandex Direct MCP** | Review campaign performance from the authorized advertising account. To try the Google Ads audit first, use the [sample search-terms CSV](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/5555d1062c5ef0e1f1c3d99adfe38dba4faeeed4/guides/examples/google-ads-search-terms-demo.csv). |
 | **Google Analytics MCP / GA4 MCP** | Compare sessions and key events over two complete periods. Start with the [free example or a GA4 export](guides/google-analytics-mcp.md). |
 | **Google Search Console MCP** | Find a page with search impressions and low CTR. Start with the [free example or an export](guides/google-search-console-mcp.md). |
 | **MongoDB orders via MCP** | Ask how many orders were created in a selected period. Use a configured orders collection with a supported schema and explicit read consent. |
@@ -36,7 +36,7 @@ Five standalone skills work without a Qonvert account. The sixth helps an assist
 
 Review spend, recorded conversions, and search terms in an existing Google Ads campaign. Use the synthetic hotel export to prepare one change for approval. To review your own account, start the trial in Qonvert. Connected actions in an assistant depend on the client, plan, and account permission.
 
-- [Google Ads MCP for Claude](https://qonvert.ai/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=guide&utm_campaign=google_ads_mcp&utm_content=skills_readme_claude_audit) — run the sample analysis and prepare an exact-match negative keyword for review. The [Markdown guide](guides/google-ads-mcp-for-claude.md) and [sample CSV](guides/examples/google-ads-search-terms-demo.csv) are also available in this repo.
+- [Google Ads MCP for Claude](https://qonvert.ai/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=guide&utm_campaign=google_ads_mcp&utm_content=skills_readme_claude_audit) — run the sample analysis and prepare an exact-match negative keyword for review. The [Markdown guide](guides/google-ads-mcp-for-claude.md) and [sample CSV](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/5555d1062c5ef0e1f1c3d99adfe38dba4faeeed4/guides/examples/google-ads-search-terms-demo.csv) are also available in this repo.
 - [Google Ads Audit Checklist](https://qonvert.ai/blog/google-ads-audit-checklist?utm_source=github&utm_medium=guide&utm_campaign=google_ads_mcp&utm_content=skills_readme_ads_checklist) — seven checks to make before changing bids or budget, with a [short Markdown version](guides/google-ads-audit-checklist.md).
 - [Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=github&utm_medium=guide&utm_campaign=google_ads_mcp&utm_content=skills_readme_trial) — connect your Google Ads account in Qonvert, no card required.
 
