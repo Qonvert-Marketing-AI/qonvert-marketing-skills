@@ -6,7 +6,7 @@ Use **Qonvert Marketing AI** to review one Google Ads campaign you already run. 
 
 ## Try the review with a sample report
 
-Download the [sample search terms CSV](examples/google-ads-search-terms-demo.csv). It contains synthetic data for a fictional hotel that runs a Search campaign. The USD report covers October 1–30, 2026. For this exercise, assume the booking action had time to report.
+Download the [sample search terms CSV](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/5555d1062c5ef0e1f1c3d99adfe38dba4faeeed4/guides/examples/google-ads-search-terms-demo.csv). It contains synthetic data for a fictional hotel that runs a Search campaign. The USD report covers October 1–30, 2026. For this exercise, assume the booking action had time to report.
 
 | Campaign | Ad group | Search term | Clicks | Spend | Recorded bookings |
 | --- | --- | --- | ---: | ---: | ---: |
