@@ -2,7 +2,7 @@
   "name": "qonvert-marketing",
   "displayName": "Qonvert Marketing AI",
   "version": "0.1.6",
-  "description": "Free Google Ads tracking checks and marketing skills for AI agents. Use Qonvert Connect to authorize project sources.",
+  "description": "Google Ads optimization MCP for existing campaigns. Review proposed changes in Qonvert. Start a 3-day free trial without a card.",
   "author": {
     "name": "Qonvert Marketing AI"
   },
@@ -10,5 +10,14 @@
   "license": "MIT",
   "icon": "./assets/logo.png",
   "privacyPolicyUrl": "https://qonvert.ai/policy",
-  "termsOfServiceUrl": "https://qonvert.ai/terms"
+  "termsOfServiceUrl": "https://qonvert.ai/terms",
+  "documentationUrl": "https://qonvert.ai/connect/google-ads-optimization",
+  "repository": "https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills",
+  "keywords": [
+    "google-ads",
+    "optimization",
+    "ppc",
+    "mcp",
+    "marketing"
+  ]
 }
