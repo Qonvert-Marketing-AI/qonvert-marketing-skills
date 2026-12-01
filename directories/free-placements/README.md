@@ -4,6 +4,14 @@ Find places to launch a product, list a local business or share software at no c
 
 [Browse in Qonvert](https://qonvert.ai/dashboard/scenarios) · [Register for Qonvert](https://qonvert.ai/sign-in?utm_source=github&utm_medium=free_placements&utm_campaign=community_catalog) · [Suggest a change on GitHub](https://github.com/Qonvert-Marketing-AI/qonvert-marketing-skills/edit/main/directories/free-placements/catalog.json)
 
+## Get a shortlist in your assistant
+
+Use Qonvert Connect at `https://mcp.qonvert.ai/mcp` with a Streamable HTTP MCP client. You can list the catalog or ask for recommendations before signing in to Qonvert. [Connection guide](../../guides/connect-qonvert.md)
+
+> I run a repair shop that sees customers in person in Russia. Use Qonvert Connect to suggest free local profiles. Show the official instructions and the eligibility or verification step for each option.
+
+Use `get_free_placement_guidance` for a shortlist matched to the business type, stage, market, and goal. Use `list_free_placement_catalog` to browse the full list. Check each platform’s rules and any existing profile before submitting anything.
+
 ## Contribute
 
 1. Edit [catalog.json](catalog.json) through GitHub or fork this repository and make a commit on your branch.
