@@ -1,8 +1,8 @@
 # Qonvert Marketing Skills
 
-Install a free Agent Skill to guide your assistant through an advertising, analytics or search task. Connect the shared Qonvert MCP server to give the assistant access to your authorized project data. Project access requires a Qonvert account. Eligible accounts can start a trial. Choose a paid plan for ongoing access to its features and limits.
+Use a free Agent Skill to review an ad campaign, compare analytics, or find a search opportunity. Connect the relevant source in Qonvert to use these workflows with your own data in your assistant.
 
-[Register for a Qonvert trial](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog) · [Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dagent_skills_catalog%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dcatalog%23billing-plans&utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=catalog)
+[Start your 3-day free trial](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog). Eligible accounts can begin without a card.
 
 ## Connect Qonvert
 
@@ -20,7 +20,7 @@ Install a free Agent Skill to guide your assistant through an advertising, analy
 | [Free Google Search Console Agent Skill](skills/google-search-console-mcp/SKILL.md) | Review organic search clicks, impressions, CTR and average position by page or query. |
 | [Free Yandex Metrica Agent Skill (Яндекс Метрика)](skills/yandex-metrika-mcp/SKILL.md) | Compare visits and configured goals from your Metrica counter. |
 
-All five skills share the same MCP connection. Qonvert runs the marketing workflows and checks project permissions and plan access. Advertising changes require confirmation of the exact proposal. [Connect catalog](https://qonvert.ai/connect)
+All five skills share the same MCP connection. Qonvert runs the marketing workflows and checks project permissions and plan access. Advertising changes require confirmation of the exact proposal. [Connect catalog](https://qonvert.ai/connect) · [Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dagent_skills_catalog%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dcatalog%23billing-plans&utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=catalog)
 
 ## Free placement directory
 

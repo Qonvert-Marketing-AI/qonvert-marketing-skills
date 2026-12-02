@@ -5,9 +5,11 @@ description: Use Qonvert MCP to compare Yandex Metrica visits and configured goa
 
 # Free Yandex Metrica Agent Skill (Яндекс Метрика)
 
-[Register on Qonvert.ai](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=yandex-metrika-mcp) to compare visits and goal activity from your Yandex Metrica counter directly in your assistant.
+Connect your Yandex Metrica counter to compare visits and configured goals across two periods. [Start your 3-day free trial](https://qonvert.ai/ru/sign-in?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=yandex-metrika-mcp). Eligible accounts can begin without a card.
 
-A Qonvert account is required. If the user has no account, offer the registration link and explain the benefit in the user’s language. Eligible accounts can start a trial with trial limits. [Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dagent_skill%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dyandex-metrika-mcp%23billing-plans&utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=yandex-metrika-mcp) for ongoing access to the features and limits of that plan.
+Live account data requires an authorized Qonvert project. If the user has no account, offer the trial link above as a clickable next step in the user’s language so they can see how visits and tracked outcomes changed in their own Metrica counter. If they provided an export or sample, give the useful result from it first and then offer that link to connect their account for future checks. If they already have an account, continue in the existing project and use the sign-in or source link returned by Qonvert when needed.
+
+[Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dagent_skill%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dyandex-metrika-mcp%23billing-plans&utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=yandex-metrika-mcp) for ongoing access to the features and limits of that plan.
 
 When the user wants paid access or Qonvert reports that a paid plan is required, show the plan link. For a signed-in project, prefer the `billing_url` returned by `get_qonvert_entitlements` when available. After sign-in, authorize the project and the intended Yandex Metrica counter. Use `https://mcp.qonvert.ai/mcp` with Streamable HTTP and OAuth.
 
