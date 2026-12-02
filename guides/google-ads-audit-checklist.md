@@ -1,12 +1,33 @@
-# Google Ads audit checklist
+# Google Ads Audit Checklist
 
-[Register or sign in to Qonvert](https://qonvert.ai/sign-in?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=google-ads-audit-checklist) and connect the Google Ads account you want to review. [Connection guide](connect-qonvert.md)
+Use this checklist to review an existing Search campaign regularly. Start with spend, recorded conversions, and the search terms you paid for. When the evidence supports a change, prepare one specific proposal for approval.
 
-Eligible Qonvert accounts can start a trial. [Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dgoogle-ads-audit-checklist%23billing-plans&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=google-ads-audit-checklist) for ongoing access to the features included in that plan.
+[Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_google_ads_trial). Eligible accounts can begin without a card. To work with your own data, follow the [Qonvert Connect setup](connect-qonvert.md) and authorize the intended Google Ads account. Or [try the synthetic hotel audit](https://qonvert.ai/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_google_ads_demo) without connecting an account.
 
-- Select the campaign and reporting period.
-- Ask for the main findings and the data supporting each one.
-- Review the exact change before approving it.
-- Check the returned status to see whether the change was applied.
+## Review a campaign
 
-[Free Google Ads Agent Skill](../skills/google-ads-mcp/SKILL.md)
+- Identify the campaign and completed reporting dates. Record the currency and exact conversion action the report counts.
+- Look at the actual search terms, spend, and recorded conversions. If a relevant term has zero recorded conversions, check conversion delay and tracking before proposing an exclusion.
+- For a clearly irrelevant search, check existing exclusions and the ad group where it matched. Pick the narrowest match type and scope the evidence supports.
+- After an approved change is applied, verify the result in Google Ads and compare spend and recorded conversions over comparable periods.
+
+[Read the full seven-step checklist](https://qonvert.ai/blog/google-ads-audit-checklist?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_full_guide).
+
+## Copy this approval note
+
+Fill in each line from an authorized report or your export. If the evidence is incomplete, record the missing information and the next check before proposing a change.
+
+```text
+Campaign and ad group
+Report dates and conversion action
+Observed search term, spend, clicks, recorded conversions, and source
+Proposed change, match type, and scope
+Relevant terms to keep eligible
+Checks before applying and metrics for the next comparison
+```
+
+In the synthetic hotel report, `hotel front desk jobs` cost $84 across 28 clicks and had zero recorded bookings. The proposed change is the exact-match negative `[hotel front desk jobs]` in Direct Bookings → City Rooms. The exclusion leaves the three listed room-booking queries outside its scope. The $84 is spend in the sample period. Follow-up data is needed to measure any savings.
+
+[Google Ads optimization setup and tool reference](https://qonvert.ai/connect/google-ads-optimization) · [Free Google Ads Agent Skill](../skills/google-ads-mcp/SKILL.md).
+
+[Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dgoogle-ads-audit-checklist%23billing-plans&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=google-ads-audit-checklist) for ongoing access to the features included in that plan.
