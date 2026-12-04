@@ -28,6 +28,6 @@ Checks before applying and metrics for the next comparison
 
 In the synthetic hotel report, `hotel front desk jobs` cost $84 across 28 clicks and had zero recorded bookings. The proposed change is the exact-match negative `[hotel front desk jobs]` in Direct Bookings → City Rooms. The exclusion leaves the three listed room-booking queries outside its scope. The $84 is spend in the sample period. Follow-up data is needed to measure any savings.
 
-[Google Ads optimization setup and tool reference](https://qonvert.ai/connect/google-ads-optimization) · [Free Google Ads Agent Skill](../skills/google-ads-mcp/SKILL.md).
+[Google Ads MCP reference](https://qonvert.ai/mcp?utm_source=github&utm_medium=guide&utm_campaign=google_ads_mcp&utm_content=audit_checklist_mcp_reference#google-ads) · [Free Google Ads Agent Skill](../skills/google-ads-mcp/SKILL.md).
 
 [Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dgoogle-ads-audit-checklist%23billing-plans&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=google-ads-audit-checklist) for ongoing access to the features included in that plan.
