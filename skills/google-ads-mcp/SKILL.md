@@ -17,4 +17,4 @@ When the user wants paid access or Qonvert reports that a paid plan is required,
 - For a new campaign, start with `get_campaign_requirements` for Google Ads and follow Qonvert's next action. Confirm the goal and budget in the account's currency.
 - Obtain explicit approval of the exact preview before applying any change. Draft creation and launch require separate approval. Use the returned status action to verify the result.
 
-[Google Ads connection help](https://qonvert.ai/connect/google-ads)
+[Google Ads connection help](https://qonvert.ai/mcp?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=google-ads-mcp_reference#google-ads)

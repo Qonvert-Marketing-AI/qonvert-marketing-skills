@@ -15,4 +15,4 @@ When the user wants paid access or Qonvert reports that a paid plan is required,
 
 Use `yandex_metrika_mcp` to check the connection and `read_metrika_report` for the requested range of complete days. State the counter, dates and reporting time zone if supplied. Compare visits and the configured goals returned by Qonvert. Flag missing goals or incomplete coverage.
 
-[Yandex Metrica connection help](https://qonvert.ai/ru/connect/yandex-metrika)
+[Yandex Metrica connection help](https://qonvert.ai/ru/mcp?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=yandex-metrika-mcp_reference#yandex-metrika)

@@ -2,11 +2,11 @@
 
 Use a free Agent Skill to review an ad campaign, compare analytics, or find a search opportunity. Connect the relevant source in Qonvert to use these workflows with your own data in your assistant.
 
-[Start your 3-day free trial](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog). Eligible accounts can begin without a card.
+[Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog_google_ads_trial) to review spend, recorded conversions, and available search terms from an existing Google Ads campaign. Eligible accounts can begin without a card.
 
 ## Connect Qonvert
 
-1. Register in Qonvert or sign in to your existing account. Open your project and connect the relevant data source.
+1. [Register in Qonvert or sign in](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog). Open your project and connect the relevant data source.
 2. Add `https://mcp.qonvert.ai/mcp` to your MCP client using Streamable HTTP. Sign in through OAuth and authorize the project and source in the client.
 3. Install the relevant skill folder in your assistant and ask about your connected account. [Connection guide](guides/connect-qonvert.md)
 

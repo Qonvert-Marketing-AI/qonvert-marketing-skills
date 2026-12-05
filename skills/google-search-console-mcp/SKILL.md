@@ -15,4 +15,4 @@ When the user wants paid access or Qonvert reports that a paid plan is required,
 
 Use `google_search_console_mcp` to check the connection and `query_search_console` for the selected property and period. Choose the page or query dimension that answers the question. Report the dates and available clicks, impressions, CTR and average position. Treat omitted rows as unavailable.
 
-[Google Search Console connection help](https://qonvert.ai/connect/google-search-console)
+[Google Search Console connection help](https://qonvert.ai/mcp?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=google-search-console-mcp_reference#google-search-console)

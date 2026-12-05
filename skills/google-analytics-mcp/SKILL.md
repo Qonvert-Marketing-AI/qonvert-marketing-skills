@@ -15,4 +15,4 @@ When the user wants paid access or Qonvert reports that a paid plan is required,
 
 Use `read_ga4_report` for the requested range of complete days. Name the property, reporting time zone and dates. Summarize the available sessions, key events and tracked purchase revenue. Use the previous period returned by Qonvert when the user asks for a comparison. Flag missing metrics and incomplete coverage.
 
-[Google Analytics connection help](https://qonvert.ai/connect/google-analytics)
+[Google Analytics connection help](https://qonvert.ai/mcp?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=google-analytics-mcp_reference#google-analytics)
