@@ -17,4 +17,4 @@ When the user wants paid access or Qonvert reports that a paid plan is required,
 - For a new campaign, start with `get_campaign_requirements` for Yandex Direct and follow Qonvert's next action. Confirm the goal and budget in the account's currency.
 - Obtain explicit approval of the exact preview before applying any change. Draft creation and launch require separate approval. Follow the returned review and status actions.
 
-[Yandex Direct connection help](https://qonvert.ai/ru/connect/yandex-direct)
+[Yandex Direct connection help](https://qonvert.ai/ru/mcp?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=yandex-direct-mcp_reference#yandex-direct)
