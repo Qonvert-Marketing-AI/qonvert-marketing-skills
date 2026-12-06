@@ -14,7 +14,7 @@ Use a free Agent Skill to review an ad campaign, compare analytics, or find a se
 
 | Skill | What to use it for |
 | --- | --- |
-| [Free Google Ads Agent Skill](skills/google-ads-mcp/SKILL.md) | Connect Google Ads, review campaign performance, optimize existing ads and prepare supported campaign drafts. |
+| [Free Google Ads Agent Skill](skills/google-ads-mcp/SKILL.md) | Connect Google Ads, review campaign performance, optimize existing ads and prepare supported campaign drafts. [Try in OpenClaw](guides/connect-qonvert.md#try-the-google-ads-skill-in-openclaw). |
 | [Free Yandex Direct Agent Skill (Яндекс Директ)](skills/yandex-direct-mcp/SKILL.md) | Connect Yandex Direct, review campaign performance, optimize existing ads and prepare supported campaign drafts. |
 | [Free Google Analytics 4 Agent Skill (GA4)](skills/google-analytics-mcp/SKILL.md) | Compare sessions, key events and tracked purchase revenue from your GA4 property. |
 | [Free Google Search Console Agent Skill](skills/google-search-console-mcp/SKILL.md) | Review organic search clicks, impressions, CTR and average position by page or query. [Try the demo CSV](guides/google-search-console-mcp.md#try-it-with-a-csv). |
