@@ -13,7 +13,8 @@ Live account data requires an authorized Qonvert project. If the user has no acc
 
 When the user wants paid access or Qonvert reports that a paid plan is required, show the plan link. For a signed-in project, prefer the `billing_url` returned by `get_qonvert_entitlements` when available. After sign-in, authorize the project and the intended Google Ads account. Use `https://mcp.qonvert.ai/mcp` with Streamable HTTP and OAuth.
 
-- Use `google_ads_mcp` to check the connection. For an existing campaign, use `inspect_ads_optimization` with the exact campaign and requested period, using the dates supported by the tool. Summarize the findings and show any proposals returned for review.
+- Use `google_ads_mcp` to check the connection. For an existing campaign, use `inspect_ads_optimization` with the exact campaign and supported dates. State the reporting scope, recorded conversion goal, and any missing coverage.
+- Before proposing a negative keyword, compare the exact search term with the offer, landing page, and ad group's target intent. Keep relevant terms eligible and treat sparse or incomplete results as observations. Show one supported proposal with the exact term, group, match type, dates, spend, recorded conversions, and reason for approval when the evidence supports it.
 - For a new campaign, start with `get_campaign_requirements` for Google Ads and follow Qonvert's next action. Confirm the goal and budget in the account's currency.
 - Obtain explicit approval of the exact preview before applying any change. Draft creation and launch require separate approval. Use the returned status action to verify the result.
 

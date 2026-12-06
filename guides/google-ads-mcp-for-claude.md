@@ -6,7 +6,11 @@ Use Qonvert Connect to review an existing Google Ads campaign in Claude. Check s
 
 ## Try the audit with sample data
 
-Follow the [step-by-step audit and CSV](https://qonvert.ai/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=claude_search_terms_demo) to try the workflow without an ad connection. In the synthetic example, one unrelated hotel search term accounted for $84 and zero recorded bookings. Use the sample to check the evidence and propose an exact-match negative keyword for review. The walkthrough also covers Claude on the web and Claude Code.
+[Open the synthetic hotel CSV](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/5555d1062c5ef0e1f1c3d99adfe38dba4faeeed4/guides/examples/google-ads-search-terms-demo.csv) and attach it to Claude. You can run the exercise before connecting an Ads account.
+
+> Read this synthetic Search Terms export. Show the campaign and ad group, total spend and recorded bookings. Pick one search term for an exact-match exclusion and explain why its intent differs from the offer. List the terms that should stay eligible and what to check before approval.
+
+The expected result is one proposal for the City Rooms ad group: add `[hotel front desk jobs]` as an exact-match negative because the query is about employment. It accounted for $84 of $312 in sample spend and recorded zero bookings. The three room-related terms recorded 11 bookings and stay eligible. Check existing negatives before approval. After applying a supported change to your own account, verify it in Google Ads and compare the same ad group over comparable periods after conversions have had time to arrive. [Full walkthrough for Claude and Claude Code](https://qonvert.ai/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=claude_search_terms_demo).
 
 ## Review your own campaign
 
