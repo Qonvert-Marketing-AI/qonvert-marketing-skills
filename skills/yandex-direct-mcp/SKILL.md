@@ -13,7 +13,9 @@ Live account data requires an authorized Qonvert project. If the user has no acc
 
 When the user wants paid access or Qonvert reports that a paid plan is required, show the plan link. For a signed-in project, prefer the `billing_url` returned by `get_qonvert_entitlements` when available. After sign-in, authorize the project and the intended Yandex Direct account. Use `https://mcp.qonvert.ai/mcp` with Streamable HTTP and OAuth.
 
-- Use `yandex_direct_mcp` to check the connection. For an existing campaign, use `inspect_ads_optimization` with the exact campaign. Summarize the findings and show returned proposals for review.
+- Use `yandex_direct_mcp` to check the connection. For an existing campaign, use `inspect_ads_optimization` with the exact campaign. Compare spend and recorded conversions over the same dates, currency, and VAT basis. State where the report has gaps.
+- Before suggesting a minus phrase, compare the search term with the ad group's offer, destination, and target intent. Keep terms that match the offer or an explicit campaign target. Flag clearly unrelated terms for manual review and explain why they are unrelated.
+- Treat `accumulating_data` or `insufficient_clicks` as observations. For a relevant term with a single click and no recorded conversion, check the selected conversion goal and wait for more data. Present an approval preview when the evidence and returned action support the change.
 - For a new campaign, start with `get_campaign_requirements` for Yandex Direct and follow Qonvert's next action. Confirm the goal and budget in the account's currency.
 - Obtain explicit approval of the exact preview before applying any change. Draft creation and launch require separate approval. Follow the returned review and status actions.
 
