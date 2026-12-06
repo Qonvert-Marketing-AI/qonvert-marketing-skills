@@ -6,7 +6,7 @@ Find a page that appears for a relevant Google search but earns few clicks. Use 
 
 ## Try it with a CSV
 
-Paste this synthetic bike repair example into your assistant:
+[Open the synthetic bike repair CSV](../examples/google-search-console-bike-repair.csv) and attach it to your assistant. You can also paste these rows:
 
 ```csv
 query,page,impressions,clicks,average_position
@@ -15,7 +15,9 @@ bike repair near me,/workshop,1200,84,4.1
 cycling routes,/blog/routes,5000,25,12.2
 ```
 
-Ask which page you should check first and why. Start with `/repair`: 45 clicks from 4,500 impressions is a 1% click-through rate (CTR), and the query matches a service the shop offers. Check that the page lets people book before drafting a title that mentions online booking. Compare the same page and query after 28 comparable days with the same search type, country, and device filters. [Full walkthrough](https://qonvert.ai/blog/google-search-console-mcp?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=search_console_csv_demo)
+> This is synthetic Search Console data for a bike repair shop. Pick one page and query worth reviewing. Show the clicks, impressions, CTR, and why the query fits the service. Tell me what to check on the page before proposing a new title.
+
+Start with `/repair`. The booking query received 45 clicks from 4,500 impressions, a 1% click-through rate (CTR), and it matches a service the shop offers. Check that the page lets people book before drafting a title that mentions online booking. Compare the same page and query after 28 comparable days with the same search type, country, and device filters. [Full walkthrough](https://qonvert.ai/blog/google-search-console-mcp?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=search_console_csv_demo)
 
 ## Review your own Search Console property
 
