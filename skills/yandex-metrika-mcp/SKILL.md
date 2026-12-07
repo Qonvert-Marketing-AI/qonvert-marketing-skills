@@ -15,4 +15,8 @@ When the user wants paid access or Qonvert reports that a paid plan is required,
 
 Use `yandex_metrika_mcp` to check the connection and `read_metrika_report` for the requested range of complete days. State the counter, dates and reporting time zone if supplied. Compare visits and the configured goals returned by Qonvert. Flag missing goals or incomplete coverage.
 
+For a Yandex Direct attribution check, compare the campaign's clicks and spend with Metrica visits and the goal that represents a completed signup, order, or payment. Use the same dates, site, and reporting time zone. If the summary lacks campaign-level evidence, use an authorized export from «Директ, сводка» or «Метки UTM», or ask for one. Keep clicks, attributed visits, and goal completions separate in the answer.
+
+Check the campaign URL, its redirects, and any handoff to a public order page on another domain. Compare `utm_source`, `utm_medium`, `utm_campaign`, and `yclid` at each step. The guest `check_marketing_tracking_url` tool reads the parameters in the URL you supply. Use a separate public URL check for redirects. Show the first step where evidence is missing and verify a completed goal in the correct counter before drawing conclusions about tracked orders. [Walkthrough in Russian](https://qonvert.ai/ru/blog/yandex-metrika-mcp?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=metrika_direct_attribution).
+
 [Yandex Metrica connection help](https://qonvert.ai/ru/mcp?utm_source=github&utm_medium=agent_skill&utm_campaign=qonvert_marketing_skills&utm_content=yandex-metrika-mcp_reference#yandex-metrika)
