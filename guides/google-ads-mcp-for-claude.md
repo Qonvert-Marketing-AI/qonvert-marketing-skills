@@ -14,7 +14,7 @@ The expected result is one proposal for the City Rooms ad group: add `[hotel fro
 
 ## Review your own campaign
 
-[Register or sign in](https://qonvert.ai/sign-in?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=google-ads-mcp-for-claude) to Qonvert and connect the intended Google Ads account. Add Qonvert Connect to Claude, authorize the project, and install the [Free Google Ads Agent Skill](../skills/google-ads-mcp/SKILL.md). See the [connection guide](connect-qonvert.md).
+[Start Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=google-ads-mcp-for-claude) in Qonvert. If asked to choose an account, select the one that contains the campaign you want to review. Add Qonvert Connect to Claude, authorize the project, and install the [Free Google Ads Agent Skill](../skills/google-ads-mcp/SKILL.md). See the [connection guide](connect-qonvert.md).
 
 ### Connect in Claude Code
 
