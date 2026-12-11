@@ -8,6 +8,7 @@ Use this checklist to review an existing Search campaign regularly. Start with s
 
 - Identify the campaign and completed reporting dates. Record the currency and exact conversion action the report counts.
 - Look at the actual search terms, spend, and recorded conversions. If a relevant term has zero recorded conversions, check conversion delay and tracking before proposing an exclusion.
+- If Google Ads counts form submissions, compare them with qualified leads and completed sales from the same click dates before changing the budget. [Run a lead quality audit](https://qonvert.ai/en/blog/google-ads-leads-but-no-sales?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_lead_quality).
 - For a clearly irrelevant search, check existing exclusions and the ad group where it matched. Pick the narrowest match type and scope the evidence supports. [Compare exact, phrase, and broad negatives on sample queries](https://qonvert.ai/en/blog/google-ads-negative-keyword-match-types?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_match_types).
 - After an approved change is applied, verify the result in Google Ads and compare spend and recorded conversions over comparable periods.
 
