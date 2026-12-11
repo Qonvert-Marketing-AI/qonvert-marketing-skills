@@ -23,6 +23,8 @@ Start with `/repair`. The booking query received 45 clicks from 4,500 impression
 
 Connect the intended property, then authorize read access for your assistant. [Connection guide](connect-qonvert.md) · [Free Google Search Console Agent Skill](../skills/google-search-console-mcp/SKILL.md)
 
+If your assistant cannot read a report, ask it to run `list_connections` for the selected Qonvert project. When the property is connected and Qonvert returns a request for Search Console read access (`qonvert.search_console.read`), approve that permission in the same MCP client. Ask the assistant to rerun `query_search_console` for the same property and dates after approval.
+
 Ask for impressions, clicks, CTR, and average position for one relevant page and query in a completed reporting period. Check page totals separately because Search Console can omit query rows. Treat missing data as unknown. Request one title suggestion for review, based on what the page already offers.
 
 [Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dgoogle-search-console-mcp%23billing-plans&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=google-search-console-mcp) for ongoing access to the features included in that plan.
