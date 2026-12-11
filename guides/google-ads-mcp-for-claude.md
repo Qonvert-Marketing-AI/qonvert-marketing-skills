@@ -16,7 +16,21 @@ The expected result is one proposal for the City Rooms ad group: add `[hotel fro
 
 [Register or sign in](https://qonvert.ai/sign-in?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=google-ads-mcp-for-claude) to Qonvert and connect the intended Google Ads account. Add Qonvert Connect to Claude, authorize the project, and install the [Free Google Ads Agent Skill](../skills/google-ads-mcp/SKILL.md). See the [connection guide](connect-qonvert.md).
 
-Ask Claude to review an existing campaign by name or ID, show its findings for a specific period, and propose one change for your review. Use the setup link when the selected account or report needs additional access.
+### Connect in Claude Code
+
+From the directory where you want to use Qonvert, run:
+
+```bash
+claude mcp add --transport http qonvert https://mcp.qonvert.ai/mcp
+```
+
+In Claude Code, run `/mcp`, select `qonvert`, and complete OAuth. Select the Qonvert project for the campaign’s website and authorize the intended Google Ads account. If the connector is already configured, use `/mcp` to check its status and reconnect if prompted. [Claude Code MCP documentation](https://code.claude.com/docs/en/mcp)
+
+### Run the first read-only check
+
+> Check which Qonvert project and Google Ads account are connected. In that account, review my existing Search campaign **[campaign name or ID]** over the last seven complete days. Show spend, recorded conversions, and the search terms you can actually read. Propose at most one supported change for my review and show the evidence. Keep relevant buyer queries eligible and leave the campaign as it is.
+
+If Claude exposes the connected tools by name, use `google_ads_mcp` to check the connection and `inspect_ads_optimization` for the selected campaign. If the campaign is missing or the report needs additional access, use the returned setup link or try the synthetic CSV above. [Google Ads MCP reference](https://qonvert.ai/mcp?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=claude_first_audit_reference#google-ads)
 
 ## Continue after the trial
 
