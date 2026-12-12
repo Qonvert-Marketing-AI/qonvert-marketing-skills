@@ -4,6 +4,8 @@ Use a free Agent Skill to review an ad campaign, compare analytics, or find a se
 
 [Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog_google_ads_trial) to review spend, recorded conversions, and available search terms from an existing Google Ads campaign. Eligible accounts can begin without a card.
 
+[Try the Google Ads audit with sample data](https://qonvert.ai/en/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog_google_ads_demo). Give your assistant the synthetic CSV and ask for one change to review. The query `hotel front desk jobs` spent $84 and recorded zero bookings in the example. Ask whether it should be an exact-match negative in the City Rooms ad group.
+
 ## Connect Qonvert
 
 1. [Register in Qonvert or sign in](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog). Open your project and connect the relevant data source.
