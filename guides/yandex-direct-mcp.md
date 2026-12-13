@@ -1,6 +1,6 @@
 # Яндекс Директ MCP
 
-Разберите расходы, учтённые конверсии и поисковые запросы по своей кампании. [Попробуйте Qonvert 3 дня без карты](https://qonvert.ai/ru/services/yandex-ads?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=yandex-direct-mcp). Подключите рекламный кабинет к проекту и разрешите доступ ассистенту через MCP. [Руководство по подключению](connect-qonvert.md)
+Разберите расходы, учтённые конверсии и поисковые запросы по своей кампании. [Попробуйте Qonvert 3 дня без карты](https://qonvert.ai/ru/services/yandex-ads?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=yandex-direct-mcp). На странице Директа нажмите **«Войти через Яндекс»**, чтобы открыть вход с выбранной настройкой Директа. Затем подключите рекламный кабинет к проекту и разрешите доступ ассистенту через MCP. [Руководство по подключению](connect-qonvert.md)
 
 Доступен пробный период для подходящих аккаунтов. [Выберите платный тариф Qonvert](https://qonvert.ai/ru/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dyandex-direct-mcp%23billing-plans&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=yandex-direct-mcp), чтобы продолжить работу с возможностями тарифа.
 
