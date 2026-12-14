@@ -21,12 +21,16 @@ In a compatible MCP client, after OAuth, start with `run_marketing_intelligence`
 
 ## Try the Google Ads skill in OpenClaw
 
-From your [OpenClaw workspace](https://docs.openclaw.ai/tools/skills), use the [Skills CLI](https://www.skills.sh/docs/cli) to copy the public skill:
+Use the [Skills CLI](https://www.skills.sh/docs/cli) from the directory of the [OpenClaw workspace](https://docs.openclaw.ai/tools/skills) that will use the skill. The command below uses Skills CLI 1.11.0 and requires Node.js 22.20 or newer.
 
 ```sh
-npx skills add Qonvert-Marketing-AI/qonvert-marketing-skills --skill google-ads-mcp --agent openclaw --copy --yes
+npm exec --yes --package skills@1.11.0 -- skills add Qonvert-Marketing-AI/qonvert-marketing-skills --skill google-ads-mcp --agent openclaw --copy --yes
 ```
 
-The skill is available in `skills/google-ads-mcp/SKILL.md` in that workspace. In an OpenClaw session for the workspace, attach the [synthetic Google Ads CSV](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/5555d1062c5ef0e1f1c3d99adfe38dba4faeeed4/guides/examples/google-ads-search-terms-demo.csv) or paste its rows. Ask for the ad group, spend, recorded bookings, and one exact-match negative keyword to review. The sample points to `[hotel front desk jobs]` in City Rooms, with $84 spent and zero recorded bookings.
+The skill is available in `skills/google-ads-mcp/SKILL.md` in that workspace. Open a session for that workspace. Attach the [synthetic Google Ads CSV](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/5555d1062c5ef0e1f1c3d99adfe38dba4faeeed4/guides/examples/google-ads-search-terms-demo.csv) or paste its rows, then send this request.
+
+> Use the Google Ads Agent Skill to review this synthetic search terms report. Give me the ad group, spend, recorded bookings, and one exact-match negative keyword to review. Use the CSV for the evidence and show the proposal before any change.
+
+The sample points to `[hotel front desk jobs]` in City Rooms, with $84 spent and zero recorded bookings.
 
 [Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=openclaw&utm_medium=skill_guide&utm_campaign=google_ads_mcp&utm_content=workspace_install) to try Qonvert with your own campaign. Eligible accounts can begin without a card. Live reports require a Qonvert project, the intended Google Ads account, and separate OAuth consent in a supported MCP client.
