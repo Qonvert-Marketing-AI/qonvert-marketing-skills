@@ -2,9 +2,9 @@
 
 Use a free Agent Skill to review an ad campaign, compare analytics, or find a search opportunity. Connect the relevant source in Qonvert to use these workflows with your own data in your assistant.
 
-[Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog_google_ads_trial) to review spend, recorded conversions, and available search terms from an existing Google Ads campaign. Eligible accounts can begin without a card.
+[Start your 3-day free trial](https://qonvert.ai/en/services/google-ads?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog_google_ads_trial) to review spend, recorded conversions, and available search terms from an existing Google Ads campaign. Eligible accounts can begin without a card.
 
-[Try the Google Ads audit with sample data](https://qonvert.ai/en/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog_google_ads_demo). Give your assistant the synthetic CSV and ask for one change to review. The query `hotel front desk jobs` spent $84 and recorded zero bookings in the example. Ask whether it should be an exact-match negative in the City Rooms ad group.
+[Try the Google Ads audit with sample data](https://qonvert.ai/en/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog_google_ads_demo). Give your assistant the synthetic CSV and ask for one change to review. The query `hotel front desk jobs` spent $84 and recorded zero bookings in the example. Ask whether it should be an exact-match negative in the City Rooms ad group. [See a Google Ads approval card](https://qonvert.ai/en/blog/google-ads-audit-checklist?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog_google_ads_approval_card) from a separate demo campaign in Qonvert.
 
 ## Connect Qonvert
 
@@ -18,7 +18,7 @@ Use a free Agent Skill to review an ad campaign, compare analytics, or find a se
 | --- | --- |
 | [Free Google Ads Agent Skill](skills/google-ads-mcp/SKILL.md) | Connect Google Ads, review campaign performance, optimize existing ads and prepare supported campaign drafts. [Try in OpenClaw](guides/connect-qonvert.md#try-the-google-ads-skill-in-openclaw). |
 | [Free Yandex Direct Agent Skill (Яндекс Директ)](skills/yandex-direct-mcp/SKILL.md) | Connect Yandex Direct, review campaign performance, optimize existing ads and prepare supported campaign drafts. |
-| [Free Google Analytics 4 Agent Skill (GA4)](skills/google-analytics-mcp/SKILL.md) | Compare sessions, key events and tracked purchase revenue from your GA4 property. |
+| [Free Google Analytics 4 Agent Skill (GA4)](skills/google-analytics-mcp/SKILL.md) | Compare sessions, key events and tracked purchase revenue from your GA4 property. [Try the demo CSV](https://qonvert.ai/en/blog/google-analytics-mcp?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog_ga4_demo). |
 | [Free Google Search Console Agent Skill](skills/google-search-console-mcp/SKILL.md) | Review organic search clicks, impressions, CTR and average position by page or query. [Try the demo CSV](guides/google-search-console-mcp.md#try-it-with-a-csv). |
 | [Free Yandex Metrica Agent Skill (Яндекс Метрика)](skills/yandex-metrika-mcp/SKILL.md) | Compare visits and configured goals from your Metrica counter. |
 
