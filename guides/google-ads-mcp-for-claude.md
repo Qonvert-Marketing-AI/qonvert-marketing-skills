@@ -2,7 +2,7 @@
 
 Use Qonvert Connect to review an existing Google Ads campaign in Claude. Check spend, recorded conversions, and available search terms, then ask for one change with evidence you can review.
 
-[Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=claude_search_terms_trial). Eligible accounts can begin without a card.
+[Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=claude_search_terms_trial). Eligible accounts can begin without a card. On the Google Ads page, choose **Continue with Google** to open sign-in with Google Ads setup selected.
 
 ## Try the audit with sample data
 
