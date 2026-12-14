@@ -2,7 +2,7 @@
 
 Use this checklist to review an existing Search campaign regularly. Start with spend, recorded conversions, and the search terms you paid for. When the evidence supports a change, prepare one specific proposal for approval.
 
-[Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_google_ads_trial). Eligible accounts can begin without a card. To work with your own data, follow the [Qonvert Connect setup](connect-qonvert.md) and authorize the intended Google Ads account. Or [try the synthetic hotel audit](https://qonvert.ai/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_google_ads_demo) without connecting an account.
+[Start your 3-day free trial](https://qonvert.ai/en/services/google-ads?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_google_ads_trial). Eligible accounts can begin without a card. On the Google Ads page, choose **Continue with Google** to open sign-in with Google Ads setup selected. To audit in an AI assistant, follow the [Qonvert Connect setup](connect-qonvert.md) and choose the project with your connected Google Ads account. Or [try the synthetic hotel audit](https://qonvert.ai/en/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_google_ads_demo) without connecting an account.
 
 ## Review a campaign
 
@@ -13,7 +13,7 @@ Use this checklist to review an existing Search campaign regularly. Start with s
 - For a clearly irrelevant search, check existing exclusions and the ad group where it matched. Pick the narrowest match type and scope the evidence supports. [Compare exact, phrase, and broad negatives on sample queries](https://qonvert.ai/en/blog/google-ads-negative-keyword-match-types?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_match_types).
 - After an approved change is applied, verify the result in Google Ads and compare spend and recorded conversions over comparable periods.
 
-[Read the full seven-step checklist](https://qonvert.ai/blog/google-ads-audit-checklist?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_full_guide).
+[Read the full seven-step checklist](https://qonvert.ai/en/blog/google-ads-audit-checklist?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_full_guide).
 
 ## Copy this approval note
 
