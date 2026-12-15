@@ -17,6 +17,14 @@ Use this checklist to review an existing Search campaign regularly. Start with s
 
 [Read the full seven-step checklist](https://qonvert.ai/en/blog/google-ads-audit-checklist?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_full_guide).
 
+## Try a conversion-goal audit
+
+Download the [synthetic campaign CSV](../examples/google-ads-conversion-goals-synthetic.csv). It shows a local service campaign with two actions in the same custom goal.
+
+> Use this CSV to compare spend per recorded action with spend per qualified lead. Explain why the quote-page view can guide bidding, show the goal change you would propose, and say what you would verify before approval.
+
+With $900 in spend, the sample gives $20.45 per recorded action and $225 per qualified lead. Ask which actions the actual campaign uses for bidding before applying the same reasoning to live data.
+
 ## Copy this approval note
 
 Fill in each line from an authorized report or your export. If the evidence is incomplete, record the missing information and the next check before proposing a change.
