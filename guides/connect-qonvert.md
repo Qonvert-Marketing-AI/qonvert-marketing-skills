@@ -11,6 +11,12 @@ Use Qonvert Connect to review an existing Google Ads campaign in your assistant.
 3. Sign in through the client's OAuth flow. Choose the project and authorize the necessary source access. Complete any sign-in step in the browser and keep credentials out of the conversation.
 4. Ask about the connected account. The assistant can use MCP discovery (`tools/list`) to find available tools. If a call requires more access, follow the returned authorization or project setup step for the selected source and then resume the request. You can also install the relevant skill from the [catalog](../README.md#skills).
 
+## If Google Ads shows no accounts
+
+- **Signed in to Qonvert but Google Ads is still disconnected.** Open [Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_permissions), choose the Google login you use for Ads, and grant the requested Google Ads access. Then select the account with the campaign you want to review.
+- **Google Ads reports `NOT_ADS_USER`.** Open [Google Ads](https://ads.google.com/) and check which Google login can see the campaign. Reconnect in Qonvert using that login, or ask the ad account administrator to grant access to your current login. See [Google's explanation of `NOT_ADS_USER`](https://developers.google.com/google-ads/api/docs/common-errors).
+- **You want to start the audit while access is pending.** Use a search terms export for the relevant campaign or try the synthetic audit above. Ask for the same evidence and proposed change as in the first request below.
+
 ## Make the first Google Ads request
 
 > Use Qonvert Connect to confirm my project and selected Google Ads account. Review one existing Search campaign for the last 30 completed days. Show spend and recorded conversions, and use search terms when the report provides them. Give me one evidence-backed change to review. If you need access, show the connection step. Keep this review read-only.
