@@ -12,6 +12,8 @@ Use a free Agent Skill to review an ad campaign, compare analytics, or find a se
 2. Add `https://mcp.qonvert.ai/mcp` to your MCP client using Streamable HTTP. Sign in through OAuth and authorize the project and source in the client.
 3. Install the relevant skill folder in your assistant and ask about your connected account. [Connection guide](guides/connect-qonvert.md)
 
+[Official MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/ai.qonvert%2Fqonvert/versions/latest) for the same Qonvert Connect server.
+
 ## Skills
 
 | Skill | What to use it for |
