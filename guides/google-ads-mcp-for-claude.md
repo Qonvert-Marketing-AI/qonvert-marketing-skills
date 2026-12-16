@@ -1,5 +1,7 @@
 # Google Ads MCP for Claude
 
+[Guía rápida en español](#guía-rápida-en-español)
+
 Use Qonvert Connect to review an existing Google Ads campaign in Claude. Check spend, recorded conversions, and available search terms, then ask for one change with evidence you can review.
 
 [Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=claude_search_terms_trial). Eligible accounts can begin without a card. On the Google Ads page, choose **Continue with Google** to open sign-in with Google Ads setup selected.
@@ -35,3 +37,15 @@ If Claude exposes the connected tools by name, use `google_ads_mcp` to check the
 ## Continue after the trial
 
 [Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dgoogle-ads-mcp-for-claude%23billing-plans&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=google-ads-mcp-for-claude) for ongoing access to the features included in that plan.
+
+## Guía rápida en español
+
+Revisa una campaña de Google Ads que ya está en marcha. Compara el gasto, las conversiones registradas y los términos de búsqueda disponibles. Pide una sola propuesta con datos para poder revisarla.
+
+[Empieza tu prueba de 3 días](https://qonvert.ai/es/services/google-ads?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=claude_es_google_ads_trial). Las cuentas elegibles pueden empezar sin tarjeta. En la página de Google Ads, elige **Continuar con Google** o [entra directamente a la configuración de Google Ads](https://qonvert.ai/es/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=claude_es_google_ads_setup). Conecta la cuenta publicitaria de la campaña, agrega Qonvert Connect en [los conectores de Claude](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) con `https://mcp.qonvert.ai/mcp` y autoriza el proyecto y la cuenta correspondientes.
+
+> Confirma el proyecto de Qonvert y la cuenta de Google Ads. Revisa mi campaña de Búsqueda [nombre o ID] durante los últimos siete días completos. Muestra el gasto, las conversiones registradas y los términos de búsqueda disponibles. Si los datos lo justifican, propón un solo cambio para revisar. Mantén la campaña tal como está.
+
+Para probar sin conectar una cuenta, adjunta el [CSV del hotel ficticio](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/5555d1062c5ef0e1f1c3d99adfe38dba4faeeed4/guides/examples/google-ads-search-terms-demo.csv) y pide un término para excluir. En esos datos, `hotel front desk jobs` consumió USD 84 y registró cero reservas. Revisa la propuesta de añadir `[hotel front desk jobs]` como palabra clave negativa exacta en el grupo City Rooms.
+
+[Referencia de Google Ads MCP](https://qonvert.ai/es/mcp?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=claude_es_google_ads_docs#google-ads). La consulta de campañas reales requiere acceso a la cuenta elegida. Cualquier cambio requiere aprobación.
