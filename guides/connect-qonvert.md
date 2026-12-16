@@ -11,6 +11,10 @@ Use Qonvert Connect to review an existing Google Ads campaign in your assistant.
 3. Sign in through the client's OAuth flow. Choose the project and authorize the necessary source access. Complete any sign-in step in the browser and keep credentials out of the conversation.
 4. Ask about the connected account. The assistant can use MCP discovery (`tools/list`) to find available tools. If a call requires more access, follow the returned authorization or project setup step for the selected source and then resume the request. You can also install the relevant skill from the [catalog](../README.md#skills).
 
+If the landing page opens a general sign-in screen, use [Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_setup) to carry your Google Ads selection into onboarding.
+
+When the assistant is signed in to Qonvert but the first Google Ads report asks for consent, follow that request from the same assistant. The daily report can request permission to read Ads data (`qonvert.ads.daily.read`). Approve access for the intended project, then retry the same account, campaign, and dates. Use the account setup steps below if Google Ads itself is still disconnected.
+
 ## If Google Ads shows no accounts
 
 - **Signed in to Qonvert but Google Ads is still disconnected.** Open [Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_permissions), then choose **Allow access** when the Google Ads access step appears. Use the Google login linked to your ads, and select the account you want to review. If you canceled the Google request, you can retry in the same project.
