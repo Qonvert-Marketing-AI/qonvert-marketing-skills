@@ -23,6 +23,8 @@ Use Qonvert Connect to review an existing Google Ads campaign in your assistant.
 
 In a compatible MCP client, after OAuth, start with `run_marketing_intelligence` using goal `optimize_ads` and provider `google_ads`, then follow its returned next step. Access to account data and actions depends on the selected source, project plan, and permissions granted to that assistant. If the campaign report is unavailable, you can reproduce the audit with a search terms export. Use the exact approval preview for any supported change, then verify the applied result in the ad account.
 
+For a daily Google Ads report, give the selected account or exact campaign and the start and end dates. Ask the assistant to show the report’s date coverage. If `read_ads_daily` returns a continuation, follow the returned action for the same report. If the client cannot continue, flag the unqueried dates and report the partial result. Estimate cost per conversion only for measured dates with a known conversion count.
+
 [Google Ads MCP reference](https://qonvert.ai/en/mcp?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_reference#google-ads). [Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dconnect-qonvert%23billing-plans&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=connect-qonvert) for ongoing access to the features included in that plan.
 
 ## Try the Google Ads skill in OpenClaw
