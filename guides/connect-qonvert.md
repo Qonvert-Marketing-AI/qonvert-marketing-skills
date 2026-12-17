@@ -15,6 +15,10 @@ If the landing page opens a general sign-in screen, use [Google Ads setup](https
 
 When the assistant is signed in to Qonvert but the first Google Ads report asks for consent, follow that request from the same assistant. The daily report can request permission to read Ads data (`qonvert.ads.daily.read`). Approve access for the intended project, then retry the same account, campaign, and dates. Use the account setup steps below if Google Ads itself is still disconnected.
 
+## Before you grant access
+
+Qeepl, Inc. operates Qonvert. The [Qonvert Privacy Policy](https://qonvert.ai/en/policy) explains what happens to data from connected accounts. In your assistant, choose the intended project and review the access requested before approving. Approving access lets the assistant use the permissions you selected. A supported Google Ads change has its own approval preview.
+
 ## If Google Ads shows no accounts
 
 - **Signed in to Qonvert but Google Ads is still disconnected.** Open [Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_permissions), then choose **Allow access** when the Google Ads access step appears. Use the Google login linked to your ads, and select the account you want to review. If you canceled the Google request, you can retry in the same project.
