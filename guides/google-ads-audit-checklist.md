@@ -26,6 +26,14 @@ Download the [synthetic campaign CSV](../examples/google-ads-conversion-goals-sy
 
 With $900 in spend, the sample gives $20.45 per recorded action and $225 per qualified lead. Ask which actions the actual campaign uses for bidding before applying the same reasoning to live data.
 
+## Try an ad schedule audit
+
+Download the [synthetic Day and Hour summary](../examples/google-ads-ad-schedule-synthetic.csv). The late time band groups weekday hours from 22:00 to midnight and from midnight to 08:00. It is an analysis example you can open in a spreadsheet or give to an assistant.
+
+> Calculate cost per booked job by time band. Keep the four tracked enquiries with zero verified bookings visible. Identify what you need to check in call handling and booking attribution before proposing a schedule test.
+
+[Read the day-and-hour walkthrough](https://qonvert.ai/en/blog/google-ads-ad-schedule?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=audit_checklist_schedule_csv).
+
 ## Copy this approval note
 
 Fill in each line from an authorized report or your export. If the evidence is incomplete, record the missing information and the next check before proposing a change.
