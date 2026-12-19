@@ -22,8 +22,12 @@ Qeepl, Inc. operates Qonvert. The [Qonvert Privacy Policy](https://qonvert.ai/en
 ## If Google Ads shows no accounts
 
 - **Signed in to Qonvert but Google Ads is still disconnected.** Open [Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_permissions), then choose **Allow access** when the Google Ads access step appears. Use the Google login linked to your ads, and select the account you want to review. If you canceled the Google request, you can retry in the same project.
+- **The account picker is empty.** Open Google Ads with the same Google login you used in Qonvert and check the account switcher for the account containing your campaign. If another Google login can open it, use that login when retrying setup in the same project. [Google Ads sign-in and account switching](https://support.google.com/google-ads/answer/1722062?hl=en)
+- **The account appears but is unavailable.** Check its status in Google Ads. Choose an active account with the intended campaign, or ask your Ads administrator to review the inactive account. Reactivating a canceled account can resume ads that were left active. [Google Ads account status and reactivation](https://support.google.com/google-ads/answer/2375392?hl=en)
 - **Google Ads reports `NOT_ADS_USER`.** Open [Google Ads](https://ads.google.com/) and check which Google login can see the campaign. Reconnect in Qonvert using that login, or ask the ad account administrator to grant access to your current login. See [Google's explanation of `NOT_ADS_USER`](https://developers.google.com/google-ads/api/docs/common-errors).
 - **You want to start the audit while access is pending.** Use a search terms export for the relevant campaign or try the synthetic audit above. Ask for the same evidence and proposed change as in the first request below.
+
+[Guía en español si la cuenta está vacía o no está disponible](https://qonvert.ai/es/blog/google-ads-audit-checklist?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_es_account_recovery).
 
 ## Make the first Google Ads request
 
