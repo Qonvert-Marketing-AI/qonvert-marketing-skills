@@ -6,7 +6,7 @@ Find a page that appears for a relevant Google search but earns few clicks. Use 
 
 ## Try it with a CSV
 
-[Open the synthetic bike repair CSV](../examples/google-search-console-bike-repair.csv) and attach it to your assistant. You can also paste these rows:
+[Open the synthetic bike repair CSV](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/fd140f3173b89eb84f38130b323971cec72633bb/examples/google-search-console-bike-repair.csv) and attach it to your assistant. You can also paste these rows:
 
 ```csv
 query,page,impressions,clicks,average_position
