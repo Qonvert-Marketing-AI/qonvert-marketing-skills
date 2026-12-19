@@ -1,2 +1,0 @@
-data_type,period_start,period_end,campaign,currency,spend,goal_type,quote_page_views,quote_page_view_optimization,quote_page_view_in_goal,qualified_leads,qualified_lead_optimization,qualified_lead_in_goal
-synthetic,2026-10-01,2026-10-30,Local services Search,USD,900.00,custom,40,secondary,true,4,primary,true
