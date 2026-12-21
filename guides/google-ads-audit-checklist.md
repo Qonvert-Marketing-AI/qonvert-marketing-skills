@@ -21,7 +21,7 @@ Use this checklist to review an existing Search campaign regularly. Start with s
 
 ## Try a conversion-goal audit
 
-Download the [synthetic campaign CSV](../examples/google-ads-conversion-goals-synthetic.csv). It shows a local service campaign with two actions in the same custom goal.
+Download the [synthetic campaign CSV](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/fd140f3173b89eb84f38130b323971cec72633bb/examples/google-ads-conversion-goals-synthetic.csv). It shows a local service campaign with two actions in the same custom goal.
 
 > Use this CSV to compare spend per recorded action with spend per qualified lead. Explain why the quote-page view can guide bidding, show the goal change you would propose, and say what you would verify before approval.
 
@@ -29,7 +29,7 @@ With $900 in spend, the sample gives $20.45 per recorded action and $225 per qua
 
 ## Try an ad schedule audit
 
-Download the [synthetic Day and Hour summary](../examples/google-ads-ad-schedule-synthetic.csv). The late time band groups weekday hours from 22:00 to midnight and from midnight to 08:00. It is an analysis example you can open in a spreadsheet or give to an assistant.
+Download the [synthetic Day and Hour summary](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/fd140f3173b89eb84f38130b323971cec72633bb/examples/google-ads-ad-schedule-synthetic.csv). The late time band groups weekday hours from 22:00 to midnight and from midnight to 08:00. It is an analysis example you can open in a spreadsheet or give to an assistant.
 
 > Calculate cost per booked job by time band. Keep the four tracked enquiries with zero verified bookings visible. Identify what you need to check in call handling and booking attribution before proposing a schedule test.
 
