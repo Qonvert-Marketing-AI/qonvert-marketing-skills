@@ -15,6 +15,18 @@ If the landing page opens a general sign-in screen, use [Google Ads setup](https
 
 When the assistant is signed in to Qonvert but the first Google Ads report asks for consent, follow that request from the same assistant. The daily report can request permission to read Ads data (`qonvert.ads.daily.read`). Approve access for the intended project, then retry the same account, campaign, and dates. Use the account setup steps below if Google Ads itself is still disconnected.
 
+## Connect from the Codex CLI
+
+Run `codex mcp list` first. If it already lists Qonvert, use that server's name. Otherwise add the hosted endpoint:
+
+```bash
+codex mcp add qonvert --url https://mcp.qonvert.ai/mcp
+```
+
+Follow the OAuth prompt to sign in to Qonvert and choose the project and source access. If you need to start OAuth separately, run `codex mcp login qonvert` with the configured server name. In a terminal without a local browser, use `codex mcp login qonvert --no-browser` and follow the instructions in that terminal. [Codex MCP setup](https://developers.openai.com/codex/mcp/).
+
+In Codex, ask Qonvert to confirm your project and list its connected sources. When Google Ads appears with read access, [make the first Google Ads request](#make-the-first-google-ads-request) for one campaign. Review any proposed change before you approve it.
+
 ## Before you grant access
 
 Qeepl, Inc. operates Qonvert. The [Qonvert Privacy Policy](https://qonvert.ai/en/policy) explains what happens to data from connected accounts. In your assistant, choose the intended project and review the access requested before approving. Approving access lets the assistant use the permissions you selected. A supported Google Ads change has its own approval preview.
