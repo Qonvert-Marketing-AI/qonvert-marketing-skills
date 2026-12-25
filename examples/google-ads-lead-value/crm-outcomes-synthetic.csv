@@ -1,0 +1,3 @@
+campaign_id,cohort_start,cohort_end,currency,matched_unique_inquiries,won_sales,average_contribution_per_sale
+demo-general,2026-10-01,2026-10-31,USD,36,3,180
+demo-installation,2026-10-01,2026-10-31,USD,20,5,180
