@@ -8,6 +8,8 @@ Use a free Agent Skill to review an ad campaign, compare analytics, or find a se
 
 [Ejemplo en español para revisar un anuncio de búsqueda responsivo](examples/google-ads-responsive-search-ad-es/README.md). Usa dos CSV con datos ficticios para proponer un título y definir cómo medirlo por el costo por solicitud.
 
+[Calculate Google Ads lead value with sample data](examples/google-ads-lead-value/README.md). Match campaign spend with synthetic CRM outcomes to see which campaign to review first.
+
 ## Connect Qonvert
 
 1. [Register in Qonvert or sign in](https://qonvert.ai/sign-in?utm_source=github&utm_medium=agent_skills_catalog&utm_campaign=qonvert_marketing_skills&utm_content=catalog). Open your project and connect the relevant data source.
