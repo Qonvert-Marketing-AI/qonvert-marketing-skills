@@ -15,15 +15,32 @@ If the landing page opens a general sign-in screen, use [Google Ads setup](https
 
 When the assistant is signed in to Qonvert but the first Google Ads report asks for consent, follow that request from the same assistant. The daily report can request permission to read Ads data (`qonvert.ads.daily.read`). Approve access for the intended project, then retry the same account, campaign, and dates. Use the account setup steps below if Google Ads itself is still disconnected.
 
+## Connect from the Codex CLI
+
+Run `codex mcp list` first. If it already lists Qonvert, use that server's name. Otherwise add the hosted endpoint:
+
+```bash
+codex mcp add qonvert --url https://mcp.qonvert.ai/mcp
+```
+
+Follow the OAuth prompt to sign in to Qonvert and choose the project and source access. If you need to start OAuth separately, run `codex mcp login qonvert` with the configured server name. In a terminal without a local browser, use `codex mcp login qonvert --no-browser` and follow the instructions in that terminal. [Codex MCP setup](https://developers.openai.com/codex/mcp/).
+
+In Codex, ask Qonvert to confirm your project and list its connected sources. When Google Ads appears with read access, [make the first Google Ads request](#make-the-first-google-ads-request) for one campaign. Review any proposed change before you approve it.
+
 ## Before you grant access
 
 Qeepl, Inc. operates Qonvert. The [Qonvert Privacy Policy](https://qonvert.ai/en/policy) explains what happens to data from connected accounts. In your assistant, choose the intended project and review the access requested before approving. Approving access lets the assistant use the permissions you selected. A supported Google Ads change has its own approval preview.
 
 ## If Google Ads shows no accounts
 
-- **Signed in to Qonvert but Google Ads is still disconnected.** Open [Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_permissions), then choose **Allow access** when the Google Ads access step appears. Use the Google login linked to your ads, and select the account you want to review. If you canceled the Google request, you can retry in the same project.
+- **Signed in to Qonvert but Google Ads is still disconnected.** Open [Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_permissions), then choose **Allow access** when the Google Ads access step appears. Choose the Google login that can open the account with your campaign. If you canceled the Google request, you can retry in the same project.
+- **The account picker is empty.** Open Google Ads with the same Google login you used in Qonvert and check the account switcher for the account containing your campaign. If you already granted access, retry the search with the existing permission. If another Google login can open the account, choose that login. On retry, Qonvert selects a single eligible account for the project and starts its initial review. With multiple eligible accounts, choose the one that contains your campaign. [Google Ads sign-in and account switching](https://support.google.com/google-ads/answer/1722062?hl=en)
+- **The account appears but is unavailable.** Check its status in Google Ads. Choose an active account with the intended campaign, or ask your Ads administrator to review the inactive account. Reactivating a canceled account can resume ads that were left active. [Google Ads account status and reactivation](https://support.google.com/google-ads/answer/2375392?hl=en)
 - **Google Ads reports `NOT_ADS_USER`.** Open [Google Ads](https://ads.google.com/) and check which Google login can see the campaign. Reconnect in Qonvert using that login, or ask the ad account administrator to grant access to your current login. See [Google's explanation of `NOT_ADS_USER`](https://developers.google.com/google-ads/api/docs/common-errors).
+- **You have no eligible account yet.** You can prepare a campaign draft in Qonvert while you verify access. To audit an existing campaign, connect the active Google Ads account that contains it.
 - **You want to start the audit while access is pending.** Use a search terms export for the relevant campaign or try the synthetic audit above. Ask for the same evidence and proposed change as in the first request below.
+
+[Guía en español si la cuenta está vacía o no está disponible](https://qonvert.ai/es/blog/google-ads-audit-checklist?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_es_account_recovery).
 
 ## Make the first Google Ads request
 
@@ -35,7 +52,7 @@ For a read-only inspection of one existing campaign, pass the exact campaign ref
 
 Campaign totals and search terms can cover different dates. For a search-term review, inspect `performance.audit_manifest.query` and check which rows belong to the requested period. If the manifest reports `no_scoped_period_metrics` or the rows only cover a comparison period, share the measured campaign totals and say which search-term dates are missing. Review an anonymized Search terms export for the same campaign and dates before proposing an exclusion. [Open the Search terms report walkthrough](https://qonvert.ai/en/blog/google-ads-search-terms-report?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_term_coverage).
 
-For a daily Google Ads report, give the selected account or exact campaign and the start and end dates. Ask the assistant to show the report’s date coverage. If `read_ads_daily` returns a continuation, follow the returned action for the same report. If the client cannot continue, flag the unqueried dates and report the partial result. Calculate cost per conversion only over measured dates with at least one recorded conversion. Show spend and the observed count separately when there are zero recorded conversions.
+For a daily Google Ads report, give the selected account or exact campaign and the start and end dates. One response can query up to 31 calendar days. For a longer request, follow the continuation from `read_ads_daily` with the same project, campaign and date range until it reports no further pages. Then show the requested dates, the dates queried by Google Ads and the dates with actual rows. Report missing rows as unknown. If the client cannot continue, show which dates it has yet to query. Calculate cost per conversion only over measured dates with at least one recorded conversion. Show spend and the observed count separately when there are zero recorded conversions.
 
 [Google Ads MCP reference](https://qonvert.ai/en/mcp?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_reference#google-ads). [Choose a paid Qonvert plan](https://qonvert.ai/sign-in?redirect=%2Fdashboard%2Fsettings%3Futm_source%3Dgithub%26utm_medium%3Dguide%26utm_campaign%3Dqonvert_marketing_skills_upgrade%26utm_content%3Dconnect-qonvert%23billing-plans&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills_upgrade&utm_content=connect-qonvert) for ongoing access to the features included in that plan.
 

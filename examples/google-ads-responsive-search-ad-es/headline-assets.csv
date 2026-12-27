@@ -1,0 +1,4 @@
+data_type,period_start,period_end,campaign,ad_group,ad_id,asset_type,headline,impressions
+synthetic,2026-11-02,2026-11-29,Limpieza comercial,Limpieza de oficinas,demo-rsa-1,headline,Limpieza para oficinas,2100
+synthetic,2026-11-02,2026-11-29,Limpieza comercial,Limpieza de oficinas,demo-rsa-1,headline,Pide un presupuesto,1480
+synthetic,2026-11-02,2026-11-29,Limpieza comercial,Limpieza de oficinas,demo-rsa-1,headline,Planes para empresas,0

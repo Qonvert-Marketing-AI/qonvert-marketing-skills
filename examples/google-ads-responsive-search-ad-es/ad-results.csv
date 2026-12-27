@@ -1,0 +1,2 @@
+data_type,period_start,period_end,campaign,ad_group,ad_id,currency,spend,clicks,conversion_action,recorded_conversions
+synthetic,2026-11-02,2026-11-29,Limpieza comercial,Limpieza de oficinas,demo-rsa-1,USD,240.00,160,Solicitud de presupuesto,12

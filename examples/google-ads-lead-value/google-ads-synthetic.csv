@@ -1,0 +1,3 @@
+campaign_id,campaign,cohort_start,cohort_end,currency,ad_spend,recorded_inquiries
+demo-general,General Search,2026-10-01,2026-10-31,USD,720,36
+demo-installation,Installation Quotes,2026-10-01,2026-10-31,USD,600,20
