@@ -2,7 +2,7 @@
 
 These two CSV files contain synthetic data for a local installation business. The cohort is defined by inquiry date. The CRM outcomes had time to come in, and the example assumes all recorded inquiries match unique leads. Contribution per sale is collected revenue less variable costs, before advertising.
 
-Give your assistant the [Google Ads report](google-ads-synthetic.csv) and the [CRM outcomes](crm-outcomes-synthetic.csv), then ask:
+Give your assistant the [Google Ads report](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/741ae455aa6469f30cd1ab166ec09290d85dd57c/examples/google-ads-lead-value/google-ads-synthetic.csv) and the [CRM outcomes](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/741ae455aa6469f30cd1ab166ec09290d85dd57c/examples/google-ads-lead-value/crm-outcomes-synthetic.csv), then ask:
 
 > Match the Google Ads rows to CRM outcomes by campaign, inquiry cohort, and currency. Calculate CRM match coverage, the close rate, cost per recorded inquiry, and estimated contribution per matched inquiry. Recommend one campaign to audit and tell me what to confirm before proposing a budget change for my approval.
 

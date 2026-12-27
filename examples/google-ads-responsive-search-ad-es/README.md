@@ -2,8 +2,8 @@
 
 Una empresa ficticia de limpieza de oficinas ofrece un plan semanal. Su página de destino explica el servicio y permite solicitar un presupuesto. Estos archivos muestran el mismo anuncio de ejemplo durante 28 días completos.
 
-- [Resultados del anuncio](ad-results.csv) con costo, clics y solicitudes registradas.
-- [Recursos del anuncio](headline-assets.csv) con impresiones por título. Una misma impresión puede incluir varios títulos.
+- [Resultados del anuncio](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/1366c185ed397235d0973664b308d331e361f6cf/examples/google-ads-responsive-search-ad-es/ad-results.csv) con costo, clics y solicitudes registradas.
+- [Recursos del anuncio](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/1366c185ed397235d0973664b308d331e361f6cf/examples/google-ads-responsive-search-ad-es/headline-assets.csv) con impresiones por título. Una misma impresión puede incluir varios títulos.
 
 Adjunta los dos CSV en tu asistente y pídele una propuesta para revisar.
 
