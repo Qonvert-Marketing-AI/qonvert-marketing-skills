@@ -4,6 +4,12 @@ Use Qonvert Connect to review an existing Google Ads campaign in your assistant.
 
 [Start your 3-day free trial](https://qonvert.ai/en/services/google-ads?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_trial). Eligible accounts can begin without a card. You can also [try the synthetic hotel audit](https://qonvert.ai/en/blog/google-ads-mcp-for-claude?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_demo) without a Qonvert account or an ad connection.
 
+## Connect from ChatGPT
+
+1. Open the published [Qonvert · Google Ads listing in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6aff19a71ea48191bc143419e6784d6e). Sign in to ChatGPT and choose **Connect**.
+2. Follow the Qonvert consent flow and choose the project that contains your Google Ads account. If the account is missing, use [Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=chatgpt_listing_google_ads_setup) to connect it. Return to ChatGPT after selecting the account.
+3. [Make the first Google Ads request](#make-the-first-google-ads-request) for one Search campaign. Ask for recorded spend and conversions, available search terms, and one proposed change to review in Qonvert.
+
 ## Connect your own sources
 
 1. For a new Google Ads connection, [start Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect_guide_google_ads_setup) and sign in to Qonvert. If setup shows **Google Ads access**, choose **Allow access** and use the Google login that can open the ad account. Then select the account that contains the campaign you want to review. For an existing connection or another source, [sign in to Qonvert](https://qonvert.ai/en/sign-in?utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=connect-qonvert) and open the intended project.
