@@ -78,4 +78,15 @@ The skill is available in `skills/google-ads-mcp/SKILL.md` in that workspace. Op
 
 The sample points to `[hotel front desk jobs]` in City Rooms, with $84 spent and zero recorded bookings.
 
+### Check that OpenClaw can see Qonvert MCP
+
+If Qonvert is not already in your OpenClaw configuration, add it as a new server. Run the probe with the OpenClaw Gateway stopped. It checks which tools the client can discover without signing in.
+
+```sh
+openclaw mcp add qonvert --url https://mcp.qonvert.ai/mcp --transport streamable-http --no-probe
+openclaw mcp probe qonvert --json
+```
+
+If you already have Qonvert configured, use just the probe with the existing server name. OpenClaw 2026.12.24 on Node.js 26.15.1 discovered the server and listed the public setup and tracking tools. Reading your own ad account requires OAuth and access to that account. [OpenClaw MCP CLI reference](https://docs.openclaw.ai/cli/mcp/registry)
+
 [Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=openclaw&utm_medium=skill_guide&utm_campaign=google_ads_mcp&utm_content=workspace_install) to try Qonvert with your own campaign. Eligible accounts can begin without a card. Live reports require a Qonvert project, the intended Google Ads account, and separate OAuth consent in a supported MCP client.
