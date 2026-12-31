@@ -8,7 +8,7 @@ Use Qonvert Connect to review an existing Google Ads campaign in your assistant.
 
 1. Open the published [Qonvert · Google Ads listing in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6aff19a71ea48191bc143419e6784d6e). Sign in to ChatGPT and choose **Connect**.
 2. Follow the Qonvert consent flow and choose the project that contains your Google Ads account. If the account is missing, use [Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=chatgpt_listing_google_ads_setup) to connect it. Return to ChatGPT after selecting the account.
-3. [Make the first Google Ads request](#make-the-first-google-ads-request) for one Search campaign. Ask for recorded spend and conversions, available search terms, and one proposed change to review in Qonvert.
+3. In a ChatGPT conversation, type `@Qonvert` and select **Qonvert · Google Ads**. You can also find the connected app in the **+** menu. [Make the first Google Ads request](#make-the-first-google-ads-request) for one Search campaign. Ask for recorded spend and conversions, available search terms, and one proposed change to review in Qonvert. [ChatGPT guide to using connected apps](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt).
 
 ## Connect your own sources
 
