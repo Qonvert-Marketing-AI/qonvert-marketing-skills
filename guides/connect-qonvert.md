@@ -89,4 +89,17 @@ openclaw mcp probe qonvert --json
 
 If you already have Qonvert configured, use just the probe with the existing server name. OpenClaw 2026.12.24 on Node.js 26.15.1 discovered the server and listed the public setup and tracking tools. Reading your own ad account requires OAuth and access to that account. [OpenClaw MCP CLI reference](https://docs.openclaw.ai/cli/mcp/registry)
 
+### Authorize an existing Google Ads account in OpenClaw
+
+Start with a Qonvert project that has the intended Google Ads account connected. After the discovery check above, configure OAuth for a read-only report if you are setting up an OpenClaw connection for the first time.
+
+```sh
+openclaw mcp configure qonvert --auth oauth --oauth-scope 'qonvert.read qonvert.ads.daily.read offline_access'
+openclaw mcp login qonvert
+```
+
+In the browser, sign in to Qonvert, confirm the project, and select the Google Ads account to share. Return to OpenClaw and ask it to confirm the project and source with `get_project` and `list_connections`. For the first report, ask for spend and recorded conversions over the last seven complete days using `read_ads_daily` with `provider: google_ads`. Report the dates actually covered and flag gaps. This access is for reporting. Preparing an advertising change depends on separate permissions and the project plan, and applying it requires approval.
+
+The OAuth configuration command was verified in OpenClaw 2026.12.24. Confirm that your report returns account data after signing in. Use the synthetic CSV example above if you are still connecting the account. [OpenClaw OAuth reference](https://docs.openclaw.ai/cli/mcp/registry)
+
 [Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=openclaw&utm_medium=skill_guide&utm_campaign=google_ads_mcp&utm_content=workspace_install) to try Qonvert with your own campaign. Eligible accounts can begin without a card. Live reports require a Qonvert project, the intended Google Ads account, and separate OAuth consent in a supported MCP client.
