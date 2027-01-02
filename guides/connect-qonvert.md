@@ -8,7 +8,7 @@ Use Qonvert Connect to review an existing Google Ads campaign in your assistant.
 
 1. Open the published [Qonvert · Google Ads listing in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6aff19a71ea48191bc143419e6784d6e). Sign in to ChatGPT and choose **Connect**.
 2. Follow the Qonvert consent flow and choose the project that contains your Google Ads account. If the account is missing, use [Google Ads setup](https://qonvert.ai/en/sign-in?redirect=%2Fdashboard%2Fonboarding%3Fstart_ads%3Dgoogle_ads&utm_source=github&utm_medium=guide&utm_campaign=qonvert_marketing_skills&utm_content=chatgpt_listing_google_ads_setup) to connect it. Return to ChatGPT after selecting the account.
-3. [Make the first Google Ads request](#make-the-first-google-ads-request) for one Search campaign. Ask for recorded spend and conversions, available search terms, and one proposed change to review in Qonvert.
+3. In a ChatGPT conversation, type `@Qonvert` and select **Qonvert · Google Ads**. You can also find the connected app in the **+** menu. [Make the first Google Ads request](#make-the-first-google-ads-request) for one Search campaign. Ask for recorded spend and conversions, available search terms, and one proposed change to review in Qonvert. [ChatGPT guide to using connected apps](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt).
 
 ## Connect your own sources
 
@@ -77,5 +77,29 @@ The skill is available in `skills/google-ads-mcp/SKILL.md` in that workspace. Op
 > Use the Google Ads Agent Skill to review this synthetic search terms report. Give me the ad group, spend, recorded bookings, and one exact-match negative keyword to review. Use the CSV for the evidence and show the proposal before any change.
 
 The sample points to `[hotel front desk jobs]` in City Rooms, with $84 spent and zero recorded bookings.
+
+### Check that OpenClaw can see Qonvert MCP
+
+If Qonvert is not already in your OpenClaw configuration, add it as a new server. Run the probe with the OpenClaw Gateway stopped. It checks which tools the client can discover without signing in.
+
+```sh
+openclaw mcp add qonvert --url https://mcp.qonvert.ai/mcp --transport streamable-http --no-probe
+openclaw mcp probe qonvert --json
+```
+
+If you already have Qonvert configured, use just the probe with the existing server name. OpenClaw 2026.12.24 on Node.js 26.15.1 discovered the server and listed the public setup and tracking tools. Reading your own ad account requires OAuth and access to that account. [OpenClaw MCP CLI reference](https://docs.openclaw.ai/cli/mcp/registry)
+
+### Authorize an existing Google Ads account in OpenClaw
+
+Start with a Qonvert project that has the intended Google Ads account connected. After the discovery check above, configure OAuth for a read-only report if you are setting up an OpenClaw connection for the first time.
+
+```sh
+openclaw mcp configure qonvert --auth oauth --oauth-scope 'qonvert.read qonvert.ads.daily.read offline_access'
+openclaw mcp login qonvert
+```
+
+In the browser, sign in to Qonvert, confirm the project, and select the Google Ads account to share. Return to OpenClaw and ask it to confirm the project and source with `get_project` and `list_connections`. For the first report, ask for spend and recorded conversions over the last seven complete days using `read_ads_daily` with `provider: google_ads`. Report the dates actually covered and flag gaps. This access is for reporting. Preparing an advertising change depends on separate permissions and the project plan, and applying it requires approval.
+
+The OAuth configuration command was verified in OpenClaw 2026.12.24. Confirm that your report returns account data after signing in. Use the synthetic CSV example above if you are still connecting the account. [OpenClaw OAuth reference](https://docs.openclaw.ai/cli/mcp/registry)
 
 [Start your 3-day free trial](https://qonvert.ai/services/google-ads?utm_source=openclaw&utm_medium=skill_guide&utm_campaign=google_ads_mcp&utm_content=workspace_install) to try Qonvert with your own campaign. Eligible accounts can begin without a card. Live reports require a Qonvert project, the intended Google Ads account, and separate OAuth consent in a supported MCP client.
