@@ -1,6 +1,6 @@
 # Google Ads budget pacing example
 
-Use this [synthetic daily spend report](daily-spend-synthetic.csv) to see if a Search campaign is likely to exceed its monthly plan. It covers April 1–15, 2026 in the account's time zone. The business set aside $1,500 for April. The CSV stores costs in US cents.
+Use this [synthetic daily spend report](https://raw.githubusercontent.com/Qonvert-Marketing-AI/qonvert-marketing-skills/c1048aba1fd0f2ec5e076190c5ac5d4013eaad5d/examples/google-ads-budget-pacing/daily-spend-synthetic.csv) to see if a Search campaign is likely to exceed its monthly plan. It covers April 1–15, 2026 in the account's time zone. The business set aside $1,500 for April. The CSV stores costs in US cents.
 
 Give your assistant the CSV and ask:
 
